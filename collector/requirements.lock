@@ -1,0 +1,34 @@
+agent-reach @ https://github.com/Panniantong/Agent-Reach/archive/f65526cbaaad3879473acc1ba6dbefd195caf2be.zip#sha256=fd60c0c7a040d595ff6d67e3998a4467e667f206c6d8a787a3092c6754277092
+anyio==4.16.0
+beautifulsoup4==4.15.0
+browser-cookie3==0.20.1
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+click==8.5.1
+curl_cffi==0.17.0
+feedparser==6.0.14
+feedparser-sgmllib==2.1.0
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.29.0
+idna==3.21
+jeepney==0.9.0
+loguru==0.8.0
+lz4==4.4.5
+markdown-it-py==4.3.0
+mdurl==0.1.2
+pycparser==3.12
+pycryptodomex==3.24.2
+Pygments==2.21.0
+python-dotenv==1.2.4
+PyYAML==6.0.4
+rdt-cli @ https://github.com/public-clis/rdt-cli/archive/5e4fb3720d5c174e976cd425ccc3b879d52cac66.zip#sha256=6d2cfec4b82fd93473fc742687a1cbd3d253eb76004da653b626863f5d115f79
+requests==2.34.2
+rich==15.0.0
+soupsieve==4.1.4
+twitter-cli==0.9.0
+typing_extensions==4.16.0
+urllib3==2.8.0
+xclienttransaction==1.0.3
+yt-dlp==2026.11.23
