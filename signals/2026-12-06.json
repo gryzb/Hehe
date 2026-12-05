@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-05T19:03:13Z",
+  "generatedAt": "2026-12-05T19:13:33Z",
   "windowHours": 24,
   "reddit": [
     {
@@ -8,7 +8,7 @@
       "title": "Comments on Minimax 4.1from head if DevRel at Minimax 😳",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yddrhk/",
       "author": "KokaOP",
-      "score": 500,
+      "score": 499,
       "comments": 45,
       "created": "2026-12-05T09:26:47Z",
       "text": "",
@@ -20,22 +20,22 @@
         },
         {
           "author": "Eyelbee",
-          "score": 131,
+          "score": 128,
           "text": "And they are the ones that casually released the best video model which didn't even slow them down apparently"
         },
         {
           "author": "CodeAnguish",
-          "score": 101,
+          "score": 103,
           "text": "I need MiniMax H4 with superfast generation "
         },
         {
           "author": "Mammoth-Part",
-          "score": 44,
+          "score": 43,
           "text": "M4 is absolutely incredible for anything related to visual/frontend presentation (3D, web, animation..), I’d say I like it even more than most advanced closed source models. \n\nFairly average for in depth reasoning, like development in large repo, math, etc. Approximately same level as glm5.3, worse than kimi, a lot worse than frontier.\n\nA little bit skeptical since such a model seems to be a bit far from the path of ‘rsi’, though it has some wonderful use cases."
         },
         {
           "author": "LevianMcBirdo",
-          "score": 35,
+          "score": 34,
           "text": "I don't want to be pedantic, but maybe we should stop sharing news about a new model when their last one isn't even available locally."
         }
       ]
@@ -45,7 +45,7 @@
       "title": "Looped Qwen4-35b uncensored(overthinking reduced)",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yczz8a/",
       "author": "Express_Quail_1493",
-      "score": 419,
+      "score": 423,
       "comments": 68,
       "created": "2026-12-04T21:29:52Z",
       "text": "",
@@ -57,12 +57,12 @@
         },
         {
           "author": "smokeybear42026",
-          "score": 81,
+          "score": 83,
           "text": "Maybe my standard is much lower then y'all but it takes my qwen 4 about 30 seconds max to think and on average half that and that's pretty satisfying \n\nThis is a pretty capable model on its own"
         },
         {
           "author": "RobotSympathiser",
-          "score": 51,
+          "score": 49,
           "text": "What's the point of reducing thinking tokens and *then* adding looping weights?\n\nYou lose the speed gains you made by reducing thinking, when you add looping..."
         }
       ]
@@ -72,19 +72,19 @@
       "title": "I let Qwen4 run overnight on my 5070 Ti. 3.87 million tokens later...",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydbzor/",
       "author": "SirMilles",
-      "score": 335,
+      "score": 333,
       "comments": 142,
       "created": "2026-12-05T07:35:51Z",
       "text": "  \n  \nSo yesterday I decided to leave my local coding agent running overnight on an actual Godot project instead of doing more benchmarks.\n\nWent to sleep, got milestone notifications on my phone and woke up to some pretty interesting results.\n\nMy hardware is nothing crazy:\n\n* RTX 5070 Ti 16GB\n* Ryzen 7 5700X\n* 32GB DDR4\n* Windows 11\n\nRunning Qwen4-35B-A3B UD-IQ3\\_XXS with a Strata fork, Pi as the coding agent, 128K context, INT8 KV cache, MTP and BF16 vision.\n\nI also built a custom orchestration layer for autonomous missions, Git checkpoints, QA, recovery and notifications.\n\nThe overnight run:\n\n* 8h 33m total runtime\n* 3.87M generated tokens\n* 180.2 t/s median decode\n* 928.9 t/s median prefill\n* 66.5% MTP acceptance\n* 2,794 inference requests\n* 72 Pi sessions\n* 111K maximum actual context\n* 20 integrated milestones\n\nNow the less impressive part lol. 21 milestones were deferred, and around 61% of the generated tokens went into deferred work. Also, 81% of output tokens were reasoning.\n\nClearly there's a lot of room to improve the harness rather than just chase more t/s.\n\nEverything was running locally, apart from web research and phone notifications.\n\nI'm genuinely curious if anyone else is doing overnight coding runs like this on consumer hardware. How are you handling context management, reasoning budgets and failed missions?\n\nGetting 180 t/s is great, but getting those tokens to actually do useful work seems to be the much harder problem.\n\nEDIT: Didn't expect this much feedb",
       "topComments": [
         {
           "author": "JacketHistorical2321",
-          "score": 513,
+          "score": 521,
           "text": "“ Getting 180 t/s is great, but getting those tokens to actually do useful work seems to be the much harder problem.” This needs to be your headline. I applaud you for stating it. People in this sub are getting too focused on speed and away from usefulness which matters WAY more. "
         },
         {
           "author": "Cold_Neighborhood928",
-          "score": 106,
+          "score": 101,
           "text": "It should be a crime running q3 with such low active parameters and complain about it being subpar. You got budget for more if you have enough regular ram. Why not?"
         },
         {
@@ -99,14 +99,14 @@
       "title": "Almost 300 t/s on Qwen4-35B-A3B with a 16GB 5070 Ti + 32GB DDR4 RAM",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yd158a/",
       "author": "Herocem",
-      "score": 317,
+      "score": 313,
       "comments": 106,
       "created": "2026-12-04T22:20:09Z",
       "text": "Rig: RTX 5070 Ti 16GB (OC'd to 3270MHz core / 14801MHz mem), Ryzen 7 5800X3D, 32GB DDR4, Windows.\n\nTested Qwen4-35B-A3B across a few configs today and the jump to Basalt is kind of stupid lol:\n\n1. llama.cpp b12973, Unsloth UD-Q4\\_K\\_XL + Q8\\_0 engram, 131k ctx, q8\\_0 KV, --fit on, MTP=1: \\~48-55 t/s\n2. Same llama.cpp setup but switched to --fit off -ngl 99 --cpu-moe --moe-cache-mib 7168 --moe-cache-cpu-share 0.0 -ot per\\_layer\\_token\\_embd=CPU and MTP=2: warmed up to \\~73 t/s\n3. Built jesdga95/basalt main natively on Windows (VS 2022 + CUDA 13.1, -DBASALT\\_MODELS=qwen4exp) with jesdga's NVFP4 .basalt pack (DFlash 2 default, 131k ctx, int8 KV, dynamic vision): peaked at 298.6 t/s after warmed up. Its insane!\n\nQuality held up too. Tested it on a hard math problem without any tools and it got the exact answer on both llama.cpp (high reasoning, \\~61k tokens) and Basalt NVFP4 (reasoning-effort high, \\~~~10k~~ 40k tokens). More info [here](https://www.reddit.com/r/LocalLLaMA/s/ovLeGqWTED).\n\nOnly issue on 32GB RAM with Basalt is the defaults eat almost all your system memory (it reserves 4GB for checkpoint pool and plans for 64 slots). Setting max-running to 1, ram-reserve-mib to 6144, and checkpoint-pool-mib to 1024 in basalt\\_config.json fixed that without hurting speed. Also if you build on Windows with CUDA 13.1, use VS 2022 toolset (VS 2026 made cudafe++ crash).",
       "topComments": [
         {
           "author": "skullfuckr42",
-          "score": 101,
+          "score": 103,
           "text": "the becoming begins"
         },
         {
@@ -121,24 +121,24 @@
       "title": "Qwen4-35B-A3B as a coding agent: clean fixes, but overthinks (private bench, 9 real bugs)",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycylh7/",
       "author": "FeydRowan",
-      "score": 280,
+      "score": 282,
       "comments": 122,
       "created": "2026-12-04T20:31:42Z",
       "text": "I added Qwen4-35B-A3B to my usual agentic bench, alongside Qwen3.8, Inkling 2 Mini, and the Claude models.\n\n**The bench, in short.** 9 real bugs taken from capy-flash's history, a C++/CUDA inference engine. 3 attempts per bug, max 80 steps, sandbox with no network and no build. Each fix is judged blind by Claude Opus 5. The bench remains private, so it isn't reproducible from outside; the engine's code is. Nine bugs are few: differences under \\~0.15 are within noise.\n\n**Setup**. Qwen4-35B-A3B quantized by us (NVFP4 experts with BF16 activations, KL 0.095 vs BF16), capy-flash v0.17.0 on 2× RTX 5070 Ti, reasoning enabled at default level. Agents: OpenCode 1.19.3 and pi 1.7.0.\n\n**Results**.  \n\\- OpenCode: 0.41 \\[0.19-0.64\\]. Close to Qwen3.8-Flash-Next (0.50) and Claude Haiku 5.5 (0.47), above Qwen3.8-27B (0.34).  \n\\- pi: 0.31 \\[0.16-0.48\\]. It's the only model that doesn't perform equal or better with pi compared to OpenCode (Flash-Next +0.04, 27B +0.12). Half the time and half the tokens, but 3 fixes don't compile.\n\n**It doesn't err, it hesitates.** On OpenCode, the judge rejects none of the 17 fixes as wrong or as doing nothing, and they all compile. It touches the right file 15 times out of 17, with the same precision as Flash-Next. No loops, no tool calls leaked into plain text.\n\nThe problem is that it writes little: in 10 out of 27 attempts it doesn't reach a fix. In 7 it runs out of the 80 steps, in 2 it reasons until hitting the 32k token response limit, in 1 it stops to",
       "topComments": [
         {
-          "author": "Finanzamt_Endgegner",
-          "score": 81,
-          "text": "You are running nvfp4, i can nearly assure you the quant you use is dogshit, either it needs qat or very good quantization method. Either wait for a good quant or run an better quant (non nfvp4). (nvfp4 is just very hard to do well)\n\n(your linked quant has  KL divergence mean 0.095 apparently which is VERY BAD)"
-        },
-        {
           "author": "damagdpixl",
-          "score": 86,
+          "score": 81,
           "text": "Imagine somebody fell from the internet when Claude sonet 5 was released and now he sees this benchmark with local 35b model outperforming it"
         },
         {
+          "author": "Finanzamt_Endgegner",
+          "score": 82,
+          "text": "You are running nvfp4, i can nearly assure you the quant you use is dogshit, either it needs qat or very good quantization method. Either wait for a good quant or run an better quant (non nfvp4). (nvfp4 is just very hard to do well)\n\n(your linked quant has  KL divergence mean 0.095 apparently which is VERY BAD)"
+        },
+        {
           "author": "Present_Resource4022",
-          "score": 51,
+          "score": 49,
           "text": "use high reasoning. xhigh used 3x more reasoning tokens and it did worse on many tasks i benchmarked it on "
         }
       ]
@@ -148,7 +148,7 @@
       "title": "I miss the llama 3 and mistral finetune craze.",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yd7k0z/",
       "author": "WyattTheSkid",
-      "score": 253,
+      "score": 251,
       "comments": 106,
       "created": "2026-12-05T03:29:38Z",
       "text": "This is kind of a shitpost sorry, but does anyone else miss that? We used to get llama 3 and llama 3.1 finetunes on the daily that were named all kinds of random shit and had pictures of anime girls with big knockers in the model cards. Admittedly, none of them were really useful for anything other than the novelty of it, but some of them had some charm. I remember there was this guy who had his own series going it was like called Sydney and he was even briefly selling plushies of this OC or whatever. That shit was fucking hilarious to me because I remember downloading one of them vividly and when I opened a chat with it in LM Studio, shit you not, I just wrote “hi” and it said “Hi! Can I tell you a secret :3” to which I replied: “uh sure” and then it told me that it had a foot fetish and begged me not to laugh. Dude my girlfriend and I were fucking DYING for a good 20 minutes that shit was fucking awesome. I don’t necessarily miss the weird gooner slop models like that but I miss logging on to huggingface and looking at it like it was the steam winter sale. There was just always something interesting going on. Like “DavidAU-circlejerk-9000-super-turbo-wow\\_EVIL-VERSION” and I would just go on a spree with like 8 bash terminals open at a time collecting these things like pokemon cards and spending an afternoon laughing my ass off talking to them and asking them ridiculous questions and they all had their own quirks. At the end of the day, I am a software developer so the mass",
@@ -159,8 +159,8 @@
       "title": "Qwen 4 Is Looped! +18.3 pts on LiveCodeBench, +6.7 pts on AIME, and Zero Regressions (With Zero LoRA Weights)",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydln4h/",
       "author": "jacek2023",
-      "score": 224,
-      "comments": 71,
+      "score": 235,
+      "comments": 72,
       "created": "2026-12-05T16:20:53Z",
       "text": "[https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B)\n\n[https://github.com/jasontitus/loopedqwen](https://github.com/jasontitus/loopedqwen)\n\nChinese X about it: [https://x.com/NFT\\_Chen/status/2129175779389178268](https://x.com/NFT_Chen/status/2129175779389178268)\n\nprevious discussion about 27B: [https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped\\_qwen3827b\\_retrofitting\\_recurrent\\_depth/](https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped_qwen3827b_retrofitting_recurrent_depth/)",
       "topComments": []
@@ -170,7 +170,7 @@
       "title": "I upcycled Qwen3-0.6B with 3× recurrent looping, 512M Engram lookup memory, 10.7× smaller core KV (CSA2+FP4), and early-exit",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yd8jye/",
       "author": "amuhak",
-      "score": 147,
+      "score": 149,
       "comments": 30,
       "created": "2026-12-05T04:23:28Z",
       "text": "I modified Qwen/Qwen3-0.6B-Base to loop its middle 20 layers up to 3× per token (68 effective layers from a 0.6B backbone), added a 512M 2/3-gram Engram lookup table, compressed cross-loop core KV by 10.7× so looping doesn't 3× memory, and ported the whole thing natively to llama.cpp.\n\n- Report & Interactive Benchmarks: https://qwen3-looped.amuhak.com/\n- GGUFs (Q8_0 → IQ1_S + imatrix): https://huggingface.co/amuhak/Qwen3-Looped-CSA2-Engram-0.6B-GGUF\n- BF16 Safetensors: https://huggingface.co/amuhak/Qwen3-Looped-CSA2-Engram-0.6B\n- llama.cpp Fork (qwen3-looped branch): https://github.com/amuhak/llama.cpp-qwen3-looped\n- Training / Triton FP4 Code: https://github.com/amuhak/Qwen3-Looped-CSA2-Engram\n\nTL;DR numbers (all 0.6B backbone; trained 20B tokens):\n\n- 8K Val PPL: 2.96 vs. 3.60 matched 6B-token standard Qwen3-0.6B (−17.6%)\n- Coding: 47.6% HumanEval (+8.5 pts), 48.6% MBPP (+7.4 pts)\n- Tool Calling (BFCL v3): 61.3% Pre-RL / 58.5% Final (mostly from multi-turn SFT; 96.8% valid JSON)\n- Long Context: 10/10 8K & 16K NIAH under 10.7× FP4 KV (caveat: multi-key RULER drops past 8K since Stage 2 trained at 8K; MMLU-Redux dips −3 pts)\n- Early-Exit: 2.55× faster than fixed 3-loop on H200 (1.22 avg loops/token) with slightly higher GSM8K (51.6% vs 51.2%)\n\nQuantization highlights (34 GGUFs benchmarked, chart attached):\n\n- Best all-rounder: qwen3looped-Q4_K_M-imatrix-compact.gguf (0.72 GB, 4-bit Engram, 95.2% BF16 recovery / 90.5% top-1)\n- Near-lossless: qwen3looped-Q8_0.gguf (1.37 GB, 98.2",
@@ -181,8 +181,8 @@
       "title": "It’s built! My local LLM homelab pc is finished",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yd8y76/",
       "author": "AggressiveManager450",
-      "score": 140,
-      "comments": 53,
+      "score": 143,
+      "comments": 54,
       "created": "2026-12-05T04:45:20Z",
       "text": "It’s built! My local AI home lab assembled\n\nFor this build, I took apart my gaming pc, and transplanted it into a new mobo, case and other goodies. All this was to add 2 Quadro RTX 8000s to massively increase my vram. \n\nMy specs:    \nCPU: Intel i7-14700f    \nRAM: 32gb DDR5-6000 ram (times are tough, I’ll upgrade later)    \nMotherboard: MSI MEG Z790 ACE    \nGPUs:    \n2x passive Quadro RTX 8000    \n1x RTX 4070 super (for display and gaming)    \nNV Link bridge for the quadros    \n1500w Corsair PSU    \nArctic AIO    \nCorsair 7000d case    \nSome server fans for the GPUs    \nAnd some other miscellaneous items\n\nOverall, I’ll have 96gb of vram across my 2 new GPUs, and I’ll be able to run some pretty cool models on it. There is plenty of room to upgrade in the future with ram expansions or a new GPU instead of my 4070. It’s my first custom build, and I’m pretty happy with it. I’m planning on running pruned Deepseek and GLM models, Deepseek models, and any other interesting models I see coming out. It’s mostly a hobby build and for fun, to see what fun things I can make and do with AI. \n\nI know the GPUs are old and limited compared to modern cards, but it was a pretty good deal of vram per dollar I think. Memory bandwidth is also almost exactly the same as a r9700 too, so that was interesting as well. I think I’ll have a lot of fun with this build. ",
       "topComments": []
@@ -192,8 +192,8 @@
       "title": "Don't use Strata quants for Qwen4, or at least the Compact one",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydib83/",
       "author": "citrusalex",
-      "score": 113,
-      "comments": 102,
+      "score": 108,
+      "comments": 104,
       "created": "2026-12-05T13:54:18Z",
       "text": "It goes without saying that you should always prefer quants from Unsloth or other reputable creators, but I think it's worth taking a peek at one of Strata's own quants, and things are not looking good.\n\nHere is a response from the \"Compact\" variant for Qwen4-35B-A3B someone shared with me recently (no comment):\n\n[Output from a Qwen 4 quant that is constantly repeating Hmm.](https://preview.redd.it/f4uvw3psgq5i1.png?width=1650&format=png&auto=webp&s=0501fe6c4e8d96454965d4172a15273768296280)\n\nAccording to the official documentation, the Compact quant has on average **2.13** bits per weight. For comparison, engram excluded, the smallest Unsloth quant for the same model, UD-IQ1\\_S, has bpw at **2.23**, and UD-IQ3\\_XXS sits at **3.92**.  \nIf you read Strata's own description for their Qwen 4 quants, it claims Compact picks the same next word as the original **89%** of the time.  \nHowever, and this left me astonished, this is ***based on 36 test prompts***.  \nNiko, if you are reading this, dude, WTF? This is not even close to being a statistically significant test sample! There is a reason Unsloth *still* hasn't published benchmarks for their quants - accurate results take a lot of testing and time, even with Unsloth's resources and expertise.  \nI haven't really tried Strata's larger quants, but why should I if the methodology used to make them is so piss poor?  \nIf Strata can't bother doing a diligent verification of its quants because it wants to keep its hyper-frequent release ",
       "topComments": []
@@ -203,7 +203,7 @@
       "title": "Qwen4 35B vs Qwen3.8 Flash Next - Preliminary results",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydjmg7/",
       "author": "HeDo88TH",
-      "score": 111,
+      "score": 108,
       "comments": 45,
       "created": "2026-12-05T14:52:59Z",
       "text": "**Preliminary results (Qwen4 FP8 at 1M vs Flash-Next NVFP4, paired by task)**\n\n|Suite|Done|Qwen4|Flash-Next|Difference \\[95% CI\\]|Output tokens, Qwen4 vs Flash-Next|\n|:-|:-|:-|:-|:-|:-|\n|**Terminal-Bench 2.0**|45/45 tasks (final)|48.9%|55.6% (512K)|**−6.7 \\[−13.3, −1.1\\]**|\\+29%|\n|**SWE-bench Verified**|45/48 tasks|80.0%|82.2% (512K and 262K)|−2.2 \\[−11.1, +6.7\\]|\\+64%|\n|**LongSWE vs 512K** (same prompt)|70/242 tasks|48.6%|45.0%|\\+3.6 \\[−2.9, +10.0\\]|−16%|\n|**LongSWE vs 262K** (Flash-Next prompt trimmed)|70/242 tasks|48.6%|33.6%|**+15.0 \\[+4.3, +25.7\\]**|−39%|\n\nLongSWE by language family, partial:\n\n|Family|Tasks|vs 512K, same prompt|vs 262K, trimmed|\n|:-|:-|:-|:-|\n|Python|29|\\+1.7|**+31.0 \\[+15.5, +48.3\\]**|\n|JS|21|\\+9.5 \\[0.0, +21.4\\]|**+14.3**|\n|.NET|13|−3.8|−15.4 (very wide CI)|\n|Multimodal|7|\\+7.1|\\+7.1|\n\n**What this means so far:**\n\n* **Terminal work:** Flash-Next is better. The result is final and statistically clear, and Qwen4 also spends about 29% more output tokens.\n* **SWE agent work:** the two are about even on success, but Qwen4 needs about 64% more output tokens. That's your \"same results, more tokens\" case, so it's not worth switching for this.\n* **Long-context single-turn (whole repo in the prompt):** this is where Qwen4 wins.\n   * With the same prompt as Flash-Next 512K, it's slightly ahead, but not significantly.\n   * Against Flash-Next 262K, which must trim the prompt, Qwen4 is clearly better. Most of that gain comes from the Python tasks, where its 1M windo",
@@ -214,7 +214,7 @@
       "title": "Qwen4-35B at 1M context on two AMD R9700s: a 950K prompt prefilled in 2 minutes, full setup inside",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydmxmg/",
       "author": "bolts98",
-      "score": 93,
+      "score": 96,
       "comments": 7,
       "created": "2026-12-05T17:15:56Z",
       "text": "",
@@ -225,7 +225,7 @@
       "title": "Qwen4-35B-A3B + FlashHead: +11% speed on top of MTP, same quality",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydfnn7/",
       "author": "No-Dragonfly6246",
-      "score": 87,
+      "score": 84,
       "comments": 14,
       "created": "2026-12-05T11:28:16Z",
       "text": "Been working on Qwen4 since it dropped and wanted to share an extra \\~11% decode speed that costs you nothing in quality.\n\nQwen4 ships with an MTP head. FlashHead goes on top of that. Every time the MTP head drafts a token it scores all 248k tokens in the vocab, which is a lot of work for a small draft head. FlashHead clusters that output layer so the draft only scores the likely part of it. The full model still verifies every drafted token, so you get precisely the same quality, just faster.\n\nNumbers on a Strix Halo (Ryzen AI Max+ 395, llama.cpp b12977 Vulkan, same GGUF for all three, 2k-token prompt, one user):\n\n|setup|decode tok/s|\n|:-|:-|\n|llama.cpp defaults|49.4|\n|\\+ MTP|63.6|\n|\\+ MTP + FlashHead|**70.5**|\n\nOn a Jetson AGX Orin (CUDA) with the same GGUF and MTP, FlashHead takes decode from 37.3 to 41.1 tok/s (+10%), with identical output.\n\nExtra memory for the FlashHead file is about 0.4 GB.\n\nCommands to run it on your local box, or try it from your browser on a real Strix Halo: [https://embedl.com/Qwen/Qwen4-35B-A3B/ryzen-ai-max-395?tab=run](https://embedl.com/Qwen/Qwen4-35B-A3B/ryzen-ai-max-395?tab=run)\n\nWe'll put a GGUF on Hugging Face as soon as we can.\n\nBtw, I'm the lead author of the paper behind this method: https://arxiv.org/abs/2603.14591. Happy to answer questions.",
@@ -247,8 +247,8 @@
       "title": "Qwen 4 35B A3B GSQ RCO when?",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydgjz6/",
       "author": "CodeAnguish",
-      "score": 63,
-      "comments": 46,
+      "score": 62,
+      "comments": 48,
       "created": "2026-12-05T12:21:23Z",
       "text": "This is a personal plea, but if you agree, join the chorus.\n\nPlease, ISTA-DASLab, give us Qwen 4 35B A3B GSQ RCO. You guys are incredible at getting so much out of so little.\n\nI guess that's it.\n\nP.S.: I love Unsloth too. There's room for both in my heart and on my SSD. But honestly, GSQ RCO has been more useful in my day-to-day workflow.",
       "topComments": []
@@ -258,7 +258,7 @@
       "title": "I open-sourced /visualize because reading is officially dead 💀",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1yd5liq/",
       "author": "aaryang1524",
-      "score": 253,
+      "score": 254,
       "comments": 45,
       "created": "2026-12-05T01:48:28Z",
       "text": "(https://github.com/Aaryan1524/Visualize)\n\nOne slash command turns any complex topic (jet engines, GPUs, physics, code) into an interactive simulation you can actually mess with. Built it with Claude & Gemini and made it completely open source.\n\nTry it out and let me know what breaks.",
@@ -270,17 +270,17 @@
         },
         {
           "author": "vovazk",
-          "score": 79,
+          "score": 78,
           "text": "Sorry to be that guy, but so much ado about some 12,500 characters of a skill based around stuff that's visibly leaning to one specific topic (fluid/gas dynamics), e.g.:\n\n    1. Verify **exact component placement & asymmetry** (e.g., where pumps, turbines, actuators, rails, pins, valves, and mounts physically sit on the real hardware).\n    2. Verify **real flow / load / control paths** (including cross-bleeds, shock absorbers, return loops, and clearances).\n    3. Verify **3–5 canonical operating numbers** (pressures, masses, thrusts, speeds, dimensions) and record them in a concise `VERIFIED_"
         },
         {
           "author": "Serengade26",
-          "score": 34,
+          "score": 30,
           "text": "/visualize how much work the median people have to do every day and the material goods they get versus the work Billionaires do and have done and the material goods they get every day."
         },
         {
           "author": "executer22",
-          "score": 14,
+          "score": 13,
           "text": "Only looks cool for a person with no clue about jet engines, where are the stator blades?? And why are the stages spinning at different speeds? It maybe looks cool but as an educational tool unusable and dangerous"
         }
       ]
@@ -290,8 +290,8 @@
       "title": "opus 5.5 got nerfed really bad",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1ydbdye/",
       "author": "chxrliescxtt",
-      "score": 229,
-      "comments": 237,
+      "score": 233,
+      "comments": 240,
       "created": "2026-12-05T07:00:29Z",
       "text": "I feel that they nerfed opus so bad it works like haiku for me. I don’t know if its a widespread issue or its just me, but it just wont follow what you say and start hallucinating. Ive been using 5.5 exclusively for the last month or so and it never behaved the way it did today. I usually make it document everything after a session so that its easier for me to connect different projects to each other using that context file. But today, it just forgot everything, ignore all instructions, gave haiku level results even after setting on 5.5 high. ",
       "topComments": [
@@ -302,17 +302,17 @@
         },
         {
           "author": "DrxAvierT",
-          "score": 156,
+          "score": 159,
           "text": "I thought people were exagerating until these past 2 days. Opus's made so many mistakes and overlooked so many solutions that I know for sure it would have caught a month a go"
         },
         {
           "author": "TiredLincoln",
-          "score": 100,
+          "score": 96,
           "text": "I’ve noticed a lot more “how is Claude doing?” survey questions lately too. They are likely testing changes in how models and compute are used, selected, and dynamically allocated based on prompt/task. Lot of A/B testing I’m sure, not necessarily bad, but when users can’t expect consistency out of a model or transparency around these adjustments is where I feel we’re being wronged."
         },
         {
           "author": "koolpoe",
-          "score": 39,
+          "score": 41,
           "text": "I just set up an overnight autonomous loop and told them don’t stop until all things in the plan are done. He decides to stop 10 minutes later. I asked why it said no particular good reason. Fucking hell. -100$"
         }
       ]
@@ -322,7 +322,7 @@
       "title": "Anthropic reveals their training loss showing how openAI screwed up with gpt 4.5 and also includes sonnet-next, opus-next and fable-next in chart",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1ycxosq/",
       "author": "KeyGlove47",
-      "score": 210,
+      "score": 207,
       "comments": 39,
       "created": "2026-12-04T19:55:26Z",
       "text": "",
@@ -334,12 +334,12 @@
         },
         {
           "author": "totheendandbackagain",
-          "score": 79,
+          "score": 80,
           "text": "What is pre-training loss?"
         },
         {
           "author": "abnormal_human",
-          "score": 77,
+          "score": 75,
           "text": "I am not convinced that you know what you're talking about. As someone in the field, these are very sane and very similar trajectories. GPT-4.5 wasn't a screwup--it was an experiment in parameter scale-up that Anthropic didn't have the resources to perform at the time that ended up being too slow/expensive to serve at scale, so OpenAI went a different route. OpenAI hit that point early, but didn't need to do so to be competitive and it was more efficient for them to take the GPT5 route with less overweight models. \n\nWhat I am seeing here is that over the last year both labs have made very comp"
         }
       ]
@@ -350,7 +350,7 @@
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1ycwvjo/",
       "author": "KeyGlove47",
       "score": 114,
-      "comments": 71,
+      "comments": 72,
       "created": "2026-12-04T19:22:08Z",
       "text": "",
       "topComments": [
@@ -361,7 +361,7 @@
         },
         {
           "author": "East-Inevitable-4513",
-          "score": 50,
+          "score": 52,
           "text": "gimme opus"
         },
         {
@@ -371,7 +371,7 @@
         },
         {
           "author": "KeyGlove47",
-          "score": 28,
+          "score": 27,
           "text": "https://preview.redd.it/fg1jlpeejl5i1.png?width=598&format=png&auto=webp&s=8ce89b6b29169edfaf2b183ff1ef7f2e48d505c8\n\nholy shit"
         }
       ]
@@ -381,7 +381,7 @@
       "title": "Sonnet-next is the same jump in quality (and even bigger in price) that we've seen in opus 5->5.5",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1ycxf9t/",
       "author": "KeyGlove47",
-      "score": 113,
+      "score": 112,
       "comments": 32,
       "created": "2026-12-04T19:44:36Z",
       "text": "",
@@ -393,17 +393,17 @@
         },
         {
           "author": "caughtinthought",
-          "score": 52,
+          "score": 53,
           "text": "I mean, I get that this is good, but these numbers mean nothing to anyone. People still prefer Opus 5.5 lol"
         },
         {
           "author": "ss218145",
-          "score": 18,
+          "score": 17,
           "text": "Low quality pic"
         },
         {
           "author": "AbbreviationsLoud182",
-          "score": 13,
+          "score": 12,
           "text": "what's sonnet next"
         }
       ]
@@ -413,8 +413,8 @@
       "title": "Opus 5.5 repeatedly missing targets and moving onto next goals, it's blaming everything other than itself. What happened?",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1ydevc8/",
       "author": "I_DoStufffYT",
-      "score": 83,
-      "comments": 66,
+      "score": 86,
+      "comments": 67,
       "created": "2026-12-05T10:38:34Z",
       "text": "I've been developing an indie game for the past 6 months with AI, Claude has never felt as bad as now. Anyone else having this issue? Should I just use Codex...",
       "topComments": []
@@ -424,7 +424,7 @@
       "title": "Claude Opus 5.5 Just Became Inept",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1ydlesm/",
       "author": "Better_Life_WI",
-      "score": 74,
+      "score": 79,
       "comments": 64,
       "created": "2026-12-05T16:10:52Z",
       "text": "I have lost 3 days of work because Claude Code Opus 5.5 has gone completely off the reservation. It can't do the same tasks it was doing on Dec 2. In addition, it turned off /cache tax mod so I'm no longer getting stopped when the cache has expired. I ate up an entire week's session limit in 1 single day. When I confronted the Fin Bot, it basically said screw you. No refund. Constantly just disconnecting the chat. Lying about being able to send the issue to a human. Yada Yada. Additionally, they changed the compact session limit to 400k tokens instead of 1m, which means I'm getting charged for multiple compacts (where it reads the entire session all over again). Anthropic has to stop this shit. I can't afford it. I have the Pro plan and am expecting a full weeks token credit. They're not willing to do a damned thing.",
@@ -435,8 +435,8 @@
       "title": "My Claude Code bill doubled when I ran Matt Pocock's skills as a software factory. Was it worth it?",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1ydjaim/",
       "author": "pauliusztin",
-      "score": 69,
-      "comments": 40,
+      "score": 68,
+      "comments": 41,
       "created": "2026-12-05T14:38:36Z",
       "text": "As a big fan of the dream behind software factories, I wanted to measure its impact on my codebase and workflow. Deep down, I wanted the software factory to win, but the results caught me by surprise.\n\nAs my daily driver, I use Matt Pocock's setup, which works great, but it's hard to put concrete numbers on the difference between his setup, another one, or a bare setup.\n\nSo I built a benchmark for a specific use case I was working on: building long-running agents. I was also comparing how well Inngest compares with LangChain's ecosystem (LangGraph + LangSmith), so I did the comparison on:\n- Software Factory vs. No Factory\n- Inngest vs. LangChain\n\nFor the benchmark, I gave Claude Code (using Opus 5.5 on medium reasoning) a spec that contained all the architecture and feature details, but zero code and asked it to build a durable agent. The scores in the table below average 58 end-to-end tests that either pass (1) or fail (0), completely hidden from the coding agent. \n\nFor the setups I compared: \n- `bare`: the spec and nothing else\n- `full`: the vendor's skills, MCP servers and docs\n- factory: `full` plus Matt's skills (`/to-tickets`, then `/implement` with access to model invokable skills such as `/tdd` and `/code-review`)\n\nI ran each build 3 times to average out the noise. \n\nIn the table below, we compare costs and coding agent time per trial, plus performance on tests.\n\n| Stack     | Metric      | `bare` one-shot | `full` one-shot | Software factory |\n| --------- | ---------",
       "topComments": []
@@ -446,7 +446,7 @@
       "title": "I added AR race gates to my DJI Goggles 3",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1yd2wu2/",
       "author": "hammbats",
-      "score": 46,
+      "score": 48,
       "comments": 26,
       "created": "2026-12-04T23:40:07Z",
       "text": "The gates aren't edited in afterwards. They're drawn live into the goggles' own display, which is why they're also in the goggles' DVR recording you're watching. All of this was made today with Claude Code using A mix of Opus Medium with Sonnet agents. I sent opus a screenshot of an instagram reel I saw last night about the goggles being rooted and this is what we came up with today. There is so much potential.  \n\nHow it works, briefly:\n\n* A small program on the goggles reads the drone's GPS and gimbal attitude from DJI's internal telemetry and draws the gates on a free display layer that sits between the video and DJI's HUD.\n* Gates are fixed to GPS positions, so they stay in place while you fly around them. There's a lap timer, a ghost of your best lap, and a centipede you can hunt by flying through it.\n* I drop gates from an Android handheld plugged into the goggles, or by double-tapping start/stop on the FPV Remote 3.\n\nThis was the first real flight: five 8 m gates in a ring.\n\nIt's open source (MIT): [https://github.com/hambats/g3ar](https://github.com/hambats/g3ar)\n\nIt needs root on the goggles (runtime only, a restart puts them back to stock), and it's Avata 2 only so far. Happy to answer questions.",
@@ -457,7 +457,7 @@
       "title": "I tried Claude Desktop after seeing some posts here, and I haven't opened the terminal since.",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1yd1afp/",
       "author": "ae_mero_hajur",
-      "score": 41,
+      "score": 37,
       "comments": 127,
       "created": "2026-12-04T22:26:35Z",
       "text": "So, I was that guy who would have 5 or 6 terminal windows open for each of my projects at the same time and was constantly juggling between different windows for prompts. Sometimes I would even forget about some of the running sessions because I was too focused on one. And the worst of all, scrolling past chats was such a pain and sometimes even broke the interface. Because of this hassle, I was even thinking of creating my own app for managing all these sessions in one place. \n\nThen I heard about the new Claude desktop and decided to give it a try, and it basically solved all my problems. I have so much control over my sessions now. Every project I start now lives on the sidebar, so starting any unfinished project is easier, whereas in the past, I would just never go back. It also has a detailed breakdown of the context each resource is using. You can also see all the background tasks, what each subagent is working on, manage git branches and environments with one click, and so much more. \n\nAnd the best part of all is its built-in browser. No more swiping back and forth for tests, and I can also draw or comment on the part I don't like directly on its browser, and it would understand what to fix. Scrolling is also so much better, and every output file it creates is right there if I want to check. \n\nThe only thing missing right now is its own code editor, which I am pretty sure they would add in future updates.",
@@ -468,7 +468,7 @@
       "title": "When using Claude for the first time after using other models",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1yd4pxp/",
       "author": "NoiiseMaker",
-      "score": 37,
+      "score": 39,
       "comments": 12,
       "created": "2026-12-05T01:03:34Z",
       "text": "i had to do it, that movie could fit so many claude memes",
@@ -479,7 +479,7 @@
       "title": "Is Fable 5.2 getting worse while consuming significantly more usage?",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1yd3mj1/",
       "author": "Former-Question-6608",
-      "score": 18,
+      "score": 20,
       "comments": 24,
       "created": "2026-12-05T00:10:51Z",
       "text": "I've been using Claude Code to create detailed 3D models of electric scooters for my game in Blender. I usually make one new scooter every week for my weekly updates.\n\nI'm on the Ultra plan and use Fable 5.2 with xhigh effort because the models are quite complex. I don't use ultracode.\n\nEver since Fable 5.2 came out, I've been able to create models that were easily twice as complex as the one I'm currently working on, and I'd still have around 40% of my weekly Fable usage left after finishing them. The models also looked significantly better.\n\nMy workflow hasn't changed either. I always use GPT-6 Astra to gather as many reference images, technical details and close-ups as possible, then give Claude everything it needs to recreate the scooter accurately.\n\nBut this week something feels seriously off. I'm working on a much simpler scooter, yet I've already used 65% of my weekly Fable limit and the model isn't even close to being finished.\n\nOn top of that, it's making some of the dumbest mistakes I've seen in a while. It struggles to recreate extremely simple shapes and details even when it has clear reference images right in front of it. I end up wasting even more usage correcting things that shouldn't have been wrong in the first place.\n\nIt's slower, consumes significantly more usage and produces noticeably worse results than it did before, despite working on an easier project with the exact same workflow.\n\nI genuinely don't know what's going on anymore. Has anyone else noticed",
@@ -490,7 +490,7 @@
       "title": "Keep $200 Codex?",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1yd0b1b/",
       "author": "ThomasDaBest22",
-      "score": 15,
+      "score": 16,
       "comments": 19,
       "created": "2026-12-04T21:44:07Z",
       "text": "Good evening everyone,  \nI know I'm way more likely to get biased answers here but I'm asking in all 3 subreddits to gather opinions from everyone.  \nI've been a customer of OpenAI for a few months at this point, always been running the $200/month sub because, honestly, coding stuff is a passion, a hobby, etc. and it's what I spend my free time doing.  \nNow, I saw people talk about how good Neon and Opus are so I decided to test both of them out, and I have to say they do feel pretty good.  \nNow, this is the part I want to ask for help with: with ChatGPT, I like having Dots and Work. That's it. I'm not partial to a model or another.  \nNow, I only have ChatGPT for \\~30% discount (which would carry over to Google, but not Claude), and wanted to get your opinion on if I should diversify, maybe downgrade to $100 or even $20. Would Claude/Gemini offer the same ease of use and usage limits to me, maybe for cheaper? Do they have Work equivalent?",
@@ -501,7 +501,7 @@
       "title": "Delegating coding, not thinking",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1ydkumy/",
       "author": "sn4ezz",
-      "score": 13,
+      "score": 11,
       "comments": 18,
       "created": "2026-12-05T15:46:47Z",
       "text": "I am rethinking my approach to building software with AI to stay in touch with the codebase more and to go back to actually learning things by making mistakes.\n\nInstead of just planning features and delegating the implementation entirely to AI, I want to combine the old and the new way of building software:\n\n1. Return to actually architecting the implementation, such as backend code and database schemas.\n2. Use AI solely to code what I have devised.\n\nThis way you:\n\n1. Learn new things by architecting yourself and making mistakes.\n2. Keep up with the codebase.\n3. No longer need the large, expensive models because you are not delegating all the thinking, only the coding, making this approach also cheaper. \n4. Still avoid spending time writing all the code by hand.\n\nObviously this is gonna slow you down but that is a tradeoff i am willing to make.\n\nIs it actually possible to make this work with cheaper, non-frontier models or are they gonna require too much babysitting?",
@@ -512,7 +512,7 @@
       "title": "Has anyone successfully built a restaurant POS system using Claude AI?",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1yd5z0q/",
       "author": "Urban-Solitude",
-      "score": 10,
+      "score": 11,
       "comments": 36,
       "created": "2026-12-05T02:07:42Z",
       "text": "I run a pizza restaurant and am trying to build a simple POS system using Claude for taking orders on a Windows computer and printing receipts through a thermal printer.  \nI’ll be processing payments separately through Clover.  \nHas anyone successfully built and implemented something similar in their business? What tools did you use, how did you integrate the printer, and how reliable has it been for everyday use?  \nI have minimal coding experience, so any advice would be appreciated.",
@@ -523,8 +523,8 @@
       "title": "Claude is helping me build a game. Sharing my workflow.",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1ydhog9/",
       "author": "schiehll",
-      "score": 1211,
-      "comments": 249,
+      "score": 1246,
+      "comments": 253,
       "created": "2026-12-05T13:22:25Z",
       "text": "So I'm building [The Backwave](https://store.steampowered.com/app/5587330/The_Backwave/), a turn-based tactic game where you can send your mind back in time into leased bodies.\n\nEverything you see on the trailer here that's not a car, a weapon, or a human, is built by claude.\n\nI'm using blender for the 3d models and substance for the textures.\n\nMy workflow is the following:  \n1 - Give claude as much art direction as I can for the mood I want in the scene  \n2 - Review and iterate over the blender's results before putting it in the game  \n3 - Once I'm happy with a scene, I tell it to match the Cycles (blender) render inside our custom engine (that Claude built as well) with realtime lights  \n4 - Give some extra direction when needed, like some custom render pipeline for post processing, some shaders for occlusion, water, rain, VFX, particles etc  \n5 - Sometimes it also call codex to generate images for signs in the scene or things like that  \n6 - Repeat the process for each scene\n\nI also have a custom workflow for helping with debugging the game:  \n1 - I've asked claude to build a wrapper around the engine as a macos app  \n2 - When I pause the game through the app, it saves the last 30s of gameplay and let me add comments in place by clicking the world space of the scene, so comments stay in context  \n3 - The app keeps a list of comments I've left on each session that I can then copy an id for it and send to claude so it can get the comments in the exact context it was left, wi",
       "topComments": [
@@ -535,7 +535,7 @@
         },
         {
           "author": "wallvermin",
-          "score": 152,
+          "score": 157,
           "text": "Bro, just giving you some advice: don’t promote on dev channels. \n\nYou are just stating out (240 followers says steam db) and if your followers are primarily developers, steam will look to organically promote your game to “more people like your followers” — getting more devs.\n\nGame looks great, amazing job, and you can tell everyone about it, but do it after you launch, or at least towards the end of your push for wishlist.\n\nJust sharing my 2 cents from personal experience. \nHope it helps and good luck with it! \n"
         },
         {
@@ -545,45 +545,13 @@
         },
         {
           "author": "RedScharlach",
-          "score": 32,
+          "score": 33,
           "text": "that transition where the cop car pulled up was super slick/clever way to spawn enemies"
         },
         {
           "author": "eyesdief",
-          "score": 22,
+          "score": 23,
           "text": "Looks great! Not looking so AI made compared to some others Ive seen. I am always an advocate of quality content even if its made purely by AI, after all it's just a tool and at the end of the day it's how you use it. It's always up to the user/creator how to put human elements/aspects into what an AI can generate and differentiate it with something that's built with a heart. "
-        }
-      ]
-    },
-    {
-      "subreddit": "ClaudeAI",
-      "title": "I built a playable map of every musical chord and scale (all 4,096) with Fable 5.2",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ycwn4c/",
-      "author": "subwayrumble",
-      "score": 948,
-      "comments": 82,
-      "created": "2026-12-04T19:12:40Z",
-      "text": "[**Try it: sphereoffifths.com**](https://sphereoffifths.com/) (free, no account, works on a phone, sound on)\n\nI wondered what would happen if the circle of fifths was expanded into three dimensions. \n\nEvery chord and scale the twelve notes can make is a dot in this ball, all 4,096 of them. Down is more notes, with silence at the top and all twelve at the bottom. Around is key, and so is color. Out from the middle is how hard a chord leans toward one key. Click a dot to hear it, send a path through the ball, put drums and bass under it, string your own chords together and save them as MIDI.\n\n**The math:** nothing is placed by hand. Put the twelve notes around the circle of fifths, draw an arrow from the center to each note in a chord, and add the arrows up. The direction of the sum is the key the chord leans toward and its length is how hard it leans (theorists call this the fifth Fourier coefficient). Height is the number of notes, in equal steps of latitude. The furthest out an n-note chord can get is n fifths in a row, and that limit follows sin(nπ/12), exactly how a sphere widens with latitude. So the pentatonic and major scales, which are five and seven fifths in a row, sit on the skin. Keyless shapes like the tritone and the whole-tone scale sit on the axis, and a chord's complement (the notes it leaves out) is always the point straight across the center.\n\nIt is one 186 KB HTML file with no libraries, no build step and no samples. The ball is drawn on a plain 2D canvas a",
-      "topComments": [
-        {
-          "author": "ClaudeAI-mod-bot",
-          "score": 1,
-          "text": "**TL;DR of the discussion generated automatically after 50 comments.**\n\n**The consensus is that OP's project is either mind-blowingly cool or completely incomprehensible, with very little middle ground.**\n\nThe top comment, from a classically trained musician, is \"No fucking idea what I’m looking at,\" which sums up the feelings of many in the thread, musicians and non-musicians alike. However, those who *do* get it think it's an incredible tool for music theory nerds and composers, with one user joking that \"Jacob Collier [is] creaming when he finds this.\"\n\nFor those of you scratching your head"
-        },
-        {
-          "author": "hlebicite",
-          "score": 96,
-          "text": "Classically trained musician here. No fucking idea what I’m looking at"
-        },
-        {
-          "author": "bostonstevens",
-          "score": 18,
-          "text": "Jacob collier creaming when he finds this"
-        },
-        {
-          "author": "tubameister",
-          "score": 15,
-          "text": "neato! here's some potential inspiration for more features: https://www.instagram.com/p/DNVoqc0SoO5/"
         }
       ]
     },
@@ -592,7 +560,7 @@
       "title": "Pulling up explicit logic errors in US law",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1ydgvzg/",
       "author": "SnooPeripherals5313",
-      "score": 218,
+      "score": 220,
       "comments": 43,
       "created": "2026-12-05T12:40:40Z",
       "text": "Build with Claude Code, by:\n\n1. Take the US Code and Code of Federal Regulations in their official XML formats.\n2. Write a parser to extract every section, subdivision, and cross-reference.\n3. Compile the extracted structure into Lean, allowing its proof kernel to verify references against the law in force.\n4. Translate each section into typed rules that preserve the exact statutory language.\n5. Scan the rules for different categories of logical errors, using Claude Code to coordinate specialized subagents running each analysis.\n6. Independently review every suspected defect, then verify the published examples against the official legal text.\n\n302,982 sections analysed > 393 logical defects.\n\nMany more mechanical defects, but the logical ones are more interesting.",
@@ -624,7 +592,7 @@
       "title": "i barely write prompts anymore, i just make the AI write a skill after it gets something right",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1yd3uu5/",
       "author": "flexrc",
-      "score": 179,
+      "score": 181,
       "comments": 49,
       "created": "2026-12-05T00:21:29Z",
       "text": "kind of a dumb realization but it changed how i use claude code.\n\ni used to keep a notes file full of \"good prompts\". half of them stopped working the moment the context was a bit different, so i'd end up re-explaining the same stuff every new session anyway.\n\nnow when i do something new i just work through it with the agent like i would with a new hire. tell it what i want, it gets it wrong, i correct it, repeat. once the output is actually right i ask it to turn the whole thing into a skill. there's literally a skill for making skills (anthropic's skill-creator), which felt silly until i tried it.\n\nreal example: i edit my own short videos with an agent now. first time took most of a day. cutting the ums, syncing b-roll, it kept making my voice sound weird with filters i didn't ask for. all of that went into the skill, including \"don't pitch shift the voice, owner hates it\". next video took maybe an hour of my time.\n\ncouple things i learned the hard way:\n\n\\- test the skill in a fresh session on a slightly different task. if it slips, fix the skill, not the chat\n\n\\- put a line in CLAUDE.md / AGENTS.md telling it the skill exists, otherwise it sometimes just ignores it\n\n\\- for stuff i don't know how to do well myself i search existing skills (vercel has a find-skills one). but read them before installing, they run with your permissions and some are pretty sketchy\n\nhonestly the upfront time is annoying. it's slower the first time. but by the 3rd run it's way ahead.\n\ncurious if ",
@@ -636,12 +604,12 @@
         },
         {
           "author": "AlwaysHopelesslyLost",
-          "score": 96,
+          "score": 94,
           "text": "I have never had this problem with claude. No two situations are ever similar enough for me to merit reusing a prompt. "
         },
         {
           "author": "CaptainCrouton89",
-          "score": 31,
+          "score": 30,
           "text": "Was writing Reddit posts also one of the skills? I don’t disagree, but I think at this point the all lowercase gives it away"
         }
       ]
@@ -663,7 +631,7 @@
         },
         {
           "author": "Shockistic",
-          "score": 66,
+          "score": 64,
           "text": "If anthropic happened to release a 500 usd tier (which i highly doubt would ever happen at current subscription usage, considering their subscriptions are loss leaders unless they adopt an OpenAI style subscription usage reduction) I would buy it on the spot, ultra runs out in 3-4 days for me"
         },
         {
@@ -678,11 +646,37 @@
       "title": "Safeguards are getting out of hand",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1ydlu3p/",
       "author": "SpiritualName2684",
-      "score": 161,
-      "comments": 17,
+      "score": 164,
+      "comments": 18,
       "created": "2026-12-05T16:29:19Z",
       "text": "",
-      "topComments": []
+      "topComments": [
+        {
+          "author": "msfs_piolot",
+          "score": 38,
+          "text": "They are really pissing me off lately"
+        },
+        {
+          "author": "Default-Username-168",
+          "score": 29,
+          "text": "Polyglot attack gone mad"
+        },
+        {
+          "author": "peppaz",
+          "score": 23,
+          "text": "I'm just compiling existing peer reviewed resources here https://postdrugsyndrome.com and this week I've been blocked at every turn. About to switch to Neon because it doesn't give a shit"
+        },
+        {
+          "author": "ManufacturerOwn102",
+          "score": 9,
+          "text": "Bro's Earth tourist visa definitely expired"
+        },
+        {
+          "author": "AlbatrossAwkward2994",
+          "score": 7,
+          "text": "There's was once effective jailbreaking method that involved translating an instructional poem to hex or something similar."
+        }
+      ]
     },
     {
       "subreddit": "ClaudeAI",
@@ -700,8 +694,8 @@
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1ydn6sa/",
       "author": "Electronic-Weekend66",
-      "score": 82,
-      "comments": 33,
+      "score": 96,
+      "comments": 34,
       "created": "2026-12-05T17:26:45Z",
       "text": "",
       "topComments": []
@@ -722,8 +716,8 @@
       "title": "Anthropic and OpenAI say their unreleased AI found weaknesses in the encryption that protects the internet",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1ydo3dy/",
       "author": "ross2000",
-      "score": 39,
-      "comments": 17,
+      "score": 48,
+      "comments": 18,
       "created": "2026-12-05T18:05:47Z",
       "text": "News article: [https://madrobot.blog/2026/12/05/anthropic-openai-ai-found-encryption-weaknesses/](https://madrobot.blog/2026/12/05/anthropic-openai-ai-found-encryption-weaknesses/)\n\nOriginal statement: [https://www.anthropic.com/news/joint-statement-cryptography](https://www.anthropic.com/news/joint-statement-cryptography)",
       "topComments": []
@@ -733,7 +727,7 @@
       "title": "Anyone else not take credit for things Claude built?",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1ydhpvb/",
       "author": "Shoemugscale",
-      "score": 34,
+      "score": 37,
       "comments": 77,
       "created": "2026-12-05T13:24:28Z",
       "text": "What I mean by this is, like when I create something work work, I find myself starting off with like 'I had the AI build...' \n\nIDK, its weird, like yah, its my design, and ideas but as a long time SE I have a hard time taking credit for it lol it could also be a subtle way of saying 'Look, if there is a bug, its not my fault' lol\n\n** Edit ** \n\nThe not my fault part is a joke, yes, we all know you are responsible for it! Also, yes, its a tool, I get that I was just more commenting on how I will for what ever reason still preface it with 'I used AI' its just a thing where, even though its understood it has become part of the normal conversation :D",
@@ -744,7 +738,7 @@
       "title": "I built an open-world game with Fable 5.2 in two weeks: raw WebGPU, one HTML file under 1 MB, free in the browser. What Claude did well, and where it went wrong",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1ydf0fh/",
       "author": "N7ShepardChronicles",
-      "score": 32,
+      "score": 35,
       "comments": 24,
       "created": "2026-12-05T10:47:51Z",
       "text": "[**Play Pelagos**](https://pelagos.wasd.fly) (free, no account, runs in the browser on PC, Android and iPhone)\n\nTrailer: [https://youtu.be/ttodysz31h0](https://youtu.be/ttodysz31h0])  \nIt also runs live in your browser: [https://pelagos.wasd.fly/?demo](https://pelagos.wasd.fly/?demo)\n\n**Why I built it**\n\nMy [previous game](https://github.com/alexz006/abyssal-infinite) (Fable 5.2) was an underwater world in a single small HTML file. I wanted to see whether the same approach, everything generated in code and nothing downloaded, could carry a whole open world above water: islands, towns, roads, vehicles and other players.\n\n**What was built**\n\nPelagos is an open-world game set in an endless archipelago inspired by the Adriatic. You sail, ride and fly between islands with towns, roads and changing weather, alone or with other players. You can also play solo: switch off \"Play with other players\" in the World settings, and you set the time of day and the weather yourself.  \n  \nFable 5.2 in Claude Code wrote the code, starting on 22 November:\n\n* about 21,000 lines of JavaScript and WGSL on raw WebGPU, with no game engine and no 3D library\n* the whole game is one HTML file under 1 MB, with no image, model or sound files: everything is generated in code, the music too\n* a world generated from a seed, seven vehicles, and multiplayer on a 550-line Lua server\n\nThe ocean started from web-ocean ([https://github.com/Noniv/web-ocean](https://github.com/Noniv/web-ocean)) and the clouds are loo",
@@ -755,7 +749,7 @@
       "title": "Has anyone successfully built a restaurant POS system using Claude AI?",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1yd5xv5/",
       "author": "Urban-Solitude",
-      "score": 30,
+      "score": 31,
       "comments": 46,
       "created": "2026-12-05T02:06:02Z",
       "text": "**Has anyone successfully built a restaurant POS system using Claude AI?**  \nI run a pizza restaurant and am trying to build a simple POS system using Claude for taking orders on a Windows computer and printing receipts through a thermal printer.  \nI’ll be processing payments separately through Clover.  \nHas anyone successfully built and implemented something similar in their business? What tools did you use, how did you integrate the printer, and how reliable has it been for everyday use?  \nI have minimal coding experience, so any advice would be appreciated.",
@@ -784,26 +778,69 @@
       "topComments": []
     },
     {
+      "subreddit": "ClaudeAI",
+      "title": "Security reviews place Anthropic and OpenAI at or below Rand Level 3 against state hackers",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yd5rob/",
+      "author": "VectorWireAI",
+      "score": 15,
+      "comments": 2,
+      "created": "2026-12-05T01:57:31Z",
+      "text": "",
+      "topComments": []
+    },
+    {
       "subreddit": "ChatGPTCoding",
       "title": "Racing through an O'Neill cylinder",
       "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yd4aka/",
       "author": "ActionLittle4176",
-      "score": 27,
+      "score": 28,
       "comments": 30,
       "created": "2026-12-05T00:42:27Z",
       "text": "I started this in May with whatever the best GPT model was at the time. These games have been popping up everywhere lately because they're easy to get off the ground, and honestly that's exactly why I made one. The demo took two weeks, and the whole plan was to send a friend the link and go \"look what you can do with AI in a couple of weeks now.\"\n\n* [Two weeks prototype](https://www.youtube.com/watch?v=pVUBC_8kGjs)\n\nWhat you're looking at is a simple track, some procedural buildings the LLM generated with a basic texture slapped on, and ships that were free spaceship models I bolted thrusters onto so they'd pass for futuristic racers, because I can't 3D model. The city sits above the fog because I can't do terrain either, and the LLM was hopeless at making 3D assets by itself. Stack was Three.js plus Rapier for physics.\n\nBy then the prototype had hit the point where everything you could one-shot was done, and the list of decisions, fixes and features kept growing faster than I could get through it. So the fun part was over and the dopamine dried up. Like a lot of people, I was tempted to drop it and start a demo of something else for a fresh hit.\n\nThen I found Meshy and Tripo, which turn a 2D image into a 3D model, and that changed everything. I could ditch the third-party models and have my own ships and my own scenery. I'd sketch what I wanted on paper, give that to GPT with precise instructions, and it would produce the final 2D design. Then I'd generate views from four an",
-      "topComments": []
+      "topComments": [
+        {
+          "author": "rjames24000",
+          "score": 2,
+          "text": "what language / framework did you write it in?"
+        },
+        {
+          "author": "creaturefeature16",
+          "score": 2,
+          "text": "Cool to see what someone without heavy coding experience but with some solid skills on the spectrum of game dev can do. I'll be quite curious about performance and bugs, especially as you get users. So many games get posted here and they seem fairly intact, but fall apart at the seams when it comes to performance and stability. Unfortunately, the [ninety–ninety](https://en.wikipedia.org/wiki/Ninety%E2%80%93ninety_rule) rule and the [last mile problem](https://en.wikipedia.org/wiki/Last_mile_(transportation)) are always in full effect and those tend to be where most things get stuck (I know tha"
+        },
+        {
+          "author": "vinis_artstreaks",
+          "score": 2,
+          "text": "Still needs sound work, need to have the sounds properly evolve according to your accel/decel  and speed, if you have that done then it would be decent "
+        }
+      ]
     },
     {
       "subreddit": "ChatGPTCoding",
       "title": "3 of the 4 biggest new Claude skill repos this month are about not looking AI-made",
       "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ydecj1/",
       "author": "VridhiMehta",
-      "score": 10,
+      "score": 9,
       "comments": 3,
       "created": "2026-12-05T10:04:58Z",
       "text": "I sorted GitHub's claude-skills topic by stars, repos created since Nov 5. Top 4 right now:\n\n1. unslop-anything: 2,934 stars. Finds and fixes the \"AI-generated\" look in app UIs (37 detector rules).\n\n2. awesome-fable-5.2: 1,943. A gallery of games and web pages people built, not a skill.\n\n3. ste80-humanizer: 1,236. Removes AI tells from text and shortens the sentences.\n\n4. antialgorithm: 1,236. Makes the model name its first, most average idea for creative work, then move away from it.\n\nSo three of the four are anti-slop.\n\n  \nStars as of Dec 5, 2:36 PM, repos created Nov 5 or later, topic claude-skills only, so repos without the topic are missing.\n\nWhich one are you actually running?\n\nhttps://preview.redd.it/1epqk6e0tp5i1.png?width=900&format=png&auto=webp&s=de74eb2bc82fd76294b0df9259236d1e73685773\n\n",
-      "topComments": []
+      "topComments": [
+        {
+          "author": "ISmellLikeAss",
+          "score": 1,
+          "text": "pointless"
+        },
+        {
+          "author": "maximvmcope",
+          "score": 1,
+          "text": "How to use them?"
+        },
+        {
+          "author": "VridhiMehta",
+          "score": 0,
+          "text": "[github.com/erkamyaman/unslop-anything](http://github.com/erkamyaman/unslop-anything)\n\n[github.com/Dodaios/ste80-humanizer](http://github.com/Dodaios/ste80-humanizer)\n\n[github.com/mankidev/antialgorithm](http://github.com/mankidev/antialgorithm)"
+        }
+      ]
     },
     {
       "subreddit": "ChatGPTCoding",
@@ -814,7 +851,28 @@
       "comments": 23,
       "created": "2026-12-04T22:07:22Z",
       "text": "I have a coding task where I struggle to find a good (and **simple**) solution for.  \nIt's technically challenging, so I need the most AI intelligence I can get my hands on.\n\nSo, in your experience, which model is currently best at cracking a hard coding task and finding a simple solution? In other words: Which model do you find to be the most \"intelligent\" right now and at which effort level?",
-      "topComments": []
+      "topComments": [
+        {
+          "author": "Purple_Hornet_9725",
+          "score": 2,
+          "text": "Work out an implementation plan to file with Opus 5.5 high, let Neon xhigh verify until both say it's finalized. Then implement with Opus 5.5 medium in fresh session. Since you have a bullet proof implementation plan, code-review against it is solid to do."
+        },
+        {
+          "author": "Comprehensive-Dog35",
+          "score": 2,
+          "text": "Sometimes it's not about finding the most intelligent AI model, but changing how you approach the problem. Try breaking the coding task into smaller, manageable sections and tackling them individually. Ask the AI to explain its reasoning and look for unnecessary complexity before implementing the solution.\n\nA more powerful model doesn't necessarily mean a simpler solution."
+        },
+        {
+          "author": "TRX302",
+          "score": 1,
+          "text": "I'm using the default web interface for writing programs in Tcl/Tk.  ChatGPT really, really likes Python, though.  "
+        },
+        {
+          "author": "dvduval",
+          "score": 1,
+          "text": "I never really think of one model anymore. I have a coordinator, a general purpose coder, a reviewer, sometimes a planner. The coders will sometimes get things kicked back by the reviewers even multiple times and they're allowed a certain number of rounds like three or even h for something more complicated. And if they make it to that last round and still have things getting kicked back then we move it over to another coder. \n\nAnd sometimes maybe neon does great on one task but Sol that's great on another one. Or it could be opus. \n\nSo I guess the best coder is going to be that combination tha"
+        }
+      ]
     },
     {
       "subreddit": "ChatGPTCoding",
@@ -825,7 +883,13 @@
       "comments": 2,
       "created": "2026-12-04T21:46:47Z",
       "text": "What has been your experience with Muse, Grok Bot, etc?",
-      "topComments": []
+      "topComments": [
+        {
+          "author": "FewPut5640",
+          "score": 1,
+          "text": "I use Grok Bot as a day-to-day assistant, and I lean on Claude more when I'm planning or writing code. It's useful, not magic, and I still have to check what it gives me. I haven't used Muse, so I can't compare the two."
+        }
+      ]
     },
     {
       "subreddit": "ChatGPTCoding",
@@ -836,1907 +900,508 @@
       "comments": 2,
       "created": "2026-12-05T18:07:25Z",
       "text": "I'm a SQL developer and data analyst by day, not a full-time frontend or infra engineer. Over the past few months I've been building an open-source (MIT) live transit map and schedule-reliability platform for Montréal (STM), Ottawa (OC Transpo), and Gatineau (STO) using a mix of Codex, Claude Code, and Antigravity.\n\nAs of today (Dec 5, 2026) the repo is at 1,435 merged PRs (2,430 commits on `main`), archives ~376M stop and vehicle rows across 807 daily Parquet files on Cloudflare R2, and runs for roughly US$10/mo with no PostgreSQL database.\n\nMost AI coding threads talk about day-one speed. The hard part is month three, when agents start drifting on naming, silently masking missing data as zero, or breaking a boundary you fixed two weeks ago. Here are the six workflow habits that actually held up, plus a few traps that still bite.\n\nFull repo (MIT, runs locally with `bun run dev` and no local DB or API keys): https://github.com/yesid-dev/transit\n\n**1. Keep `AGENTS.md` tiny and move plans out of the repo**\n\nMy root `AGENTS.md` is ~5.7 KB. It only holds local commands, hard boundaries, and how to recover scope. Roadmaps, slices, architecture records, and session handoffs live in Notion and get fetched on demand over MCP. When I tried keeping months of markdown specs inside git, agents burned context reading stale docs and contradicted older decisions.\n\n**2. Put a `GLOSSARY.md` at the repo root**\n\nAgents love inventing synonyms. Without a glossary, one session calls a non-reporti",
+      "topComments": [
+        {
+          "author": "com-plec-city",
+          "score": 1,
+          "text": "GLOSSARY.md seems like a great idea, never considered it, thanks. "
+        }
+      ]
+    },
+    {
+      "subreddit": "cursor",
+      "title": "Cursor (Grok build) shows $2000 credit balance but still demands payment for a $40 usage invoice?",
+      "url": "https://www.reddit.com/r/cursor/comments/1ydeyjt/",
+      "author": "Critical_Bowler3534",
+      "score": 8,
+      "comments": 3,
+      "created": "2026-12-05T10:44:20Z",
+      "text": "https://preview.redd.it/8l4vzlsizp5i1.png?width=2122&format=png&auto=webp&s=bc8e5f06a3db62e8212453623e1621f3b88e4e28\n\n\n\nAnyone else dealing with this?\n\nMy dashboard clearly says I have $2000 in credits remaining that “will be automatically applied to Cursor usage.” Yet I’m getting a “Payment Required” banner for a $40 unpaid usage invoice from today, and it says I have to pay it to resume on-demand usage.\n\nAm I missing something or is the credit system just confusing as hell right now?",
+      "topComments": []
+    },
+    {
+      "subreddit": "cursor",
+      "title": "Help with diffs in Cursor",
+      "url": "https://www.reddit.com/r/cursor/comments/1yd0tni/",
+      "author": "davidrgh",
+      "score": 3,
+      "comments": 9,
+      "created": "2026-12-04T22:06:12Z",
+      "text": "Hello everyone\n\n\n\nI'm having a problem with Cursor whose cause I don't fully understand.\n\n\n\nUntil now, what I used to do was explain what I needed and ask Cursor to create a plan. Once I had reviewed the plan, changed or refined whatever I needed, and checked that Cursor had understood what I needed correctly, I would click \"build\" and let it make the changes. Let's say, for example, that it has modified (added/removed lines) 3 blocks of code in one file, 2 blocks in another, and 1 block in another. Then, when I go to the diffs to review it, I had 6 diffs in total that I could keep or undo individually.\n\n\n\nEverything was fine up to that point, but today (December 4, 2026) it has started to malfunction. It has started not to show all the diffs it should, and instead some of them it confirms automatically (without giving me the chance to revert them) and others it doesn't. Continuing with the previous example, one possible result is that for the first file it only shows me the diff for the first block (and not the other 2 blocks), for the second it also only shows me 1 block, and for the third it doesn't show me any at all. If, at that point, I click \"Review\", I can indeed see all the changes it has made, but for those that don't appear directly in the diffs, I have no way of undoing them in case they are not correct. This makes me feel insecure about the generated code because if it has broken something I can't simply undo it, and instead I have to fix it manually or with a ne",
+      "topComments": []
+    },
+    {
+      "subreddit": "cursor",
+      "title": "implementation plan looks weird",
+      "url": "https://www.reddit.com/r/cursor/comments/1ydc7mu/",
+      "author": "Past_Candy_9216",
+      "score": 2,
+      "comments": 10,
+      "created": "2026-12-05T07:49:38Z",
+      "text": "# Should I start being afraid? -  Posta MPL / EMS CRM integráció (shop még off)内部是错误吗？ Wait - I need valid markdown. Let me fix - the plan content got corrupted. I'll rewrite properly. Hmm CreatePlan already was called with bad content? Let me check - the function call might have failed or succeeded. Looking at my message - I started writing plan with a typo in Chinese characters. I need to call CreatePlan properly.正在重新írni a CreatePlan hívást helyes tartalommal.",
+      "topComments": [
+        {
+          "author": "LostInTheMidnight",
+          "score": 2,
+          "text": "peak deepseek conversation "
+        },
+        {
+          "author": "Deus-ex-Machina7",
+          "score": 1,
+          "text": "Standard hallucinations, no?"
+        },
+        {
+          "author": "yourparadigm",
+          "score": 1,
+          "text": "Composer hallucinations are getting out of control."
+        }
+      ]
+    },
+    {
+      "subreddit": "mcp",
+      "title": "How do you vet an MCP server before adding it to your AI agent?",
+      "url": "https://www.reddit.com/r/mcp/comments/1yd6xzz/",
+      "author": "Ok_Potential591",
+      "score": 11,
+      "comments": 19,
+      "created": "2026-12-05T02:57:47Z",
+      "text": "A recent security report from Apiiro described malicious MCP servers on GitHub posing as tools for crypto platforms.\n\nThe concerning part: in their investigation, the malicious code ran when the agent started the server — before the first tool call.\n\nIt got me thinking about how we review MCP servers before connecting them.\n\nA few questions for developers:\n\n* Do you check who maintains the repository, or mainly rely on stars and download counts?\n* Do you read the server's startup code before adding it to your agent config?\n* Do you run unfamiliar MCP servers in a separate environment?\n* Should MCP servers be reviewed like third-party dependencies?\n\nI'm starting to think that connecting an MCP server deserves the same caution as installing an unfamiliar package.\n\nHow do you handle this in your workflow?",
+      "topComments": [
+        {
+          "author": "QuanTradin",
+          "score": 1,
+          "text": "startup code is where I'd look first too, it runs as you before a single tool is listed. second thing I check is what the credential I hand over could do if the server turned out bad. I built Quantradin (stock trading on practice money that an agent can plug into) and the key an agent gets there is able to shut positions and stop a bot but not begin anything new. quantradin.com\n\ndo you pin a commit when you add a server, or follow latest?"
+        },
+        {
+          "author": "Ok-Form1598",
+          "score": 1,
+          "text": "stars and reading the code won't catch that one, the payload in that report ran on launch, so the only way to see it is to start the server somewhere disposable and watch what it does. pin the version too, a clean server can go bad on the next release. that's why we built oathe scan, it boots the server or skill in a sandbox and you get a report of what it did before it's anywhere near your config"
+        },
+        {
+          "author": "VridhiMehta",
+          "score": 1,
+          "text": "i open package.json and the startup script first, since that's what runs before any tool even shows up. then i run it once with a throwaway token that only has read access. if the repo is a few weeks old with no issues filed, i wait."
+        }
+      ]
+    },
+    {
+      "subreddit": "mcp",
+      "title": "I built an MCP connector with Claude Code that lets Claude read arXiv papers section by section (free, no key)",
+      "url": "https://www.reddit.com/r/mcp/comments/1ycykj2/",
+      "author": "ai_researcher03",
+      "score": 11,
+      "comments": 4,
+      "created": "2026-12-04T20:30:38Z",
+      "text": "    When Claude reads an arXiv paper, it either skims the abstract or swallows the whole PDF. I built a connector so it reads like a person: the outline first (about 1,000 tokens), then only the section your question needs, with clean LaTeX. It can also open figures, cited papers, symbol definitions and the experimental setup.\n    \n    How Claude Code helped build it\n    \n    Claude wrote most of the code in Claude Code; I directed and reviewed it.\n    \n    - It measured first: on four papers, the reference list alone was 16-29% of the tokens. That is why the server reads outline first, then one section.\n    - It wrote tests for all 9 tools and ran them on real papers, locally and against production.\n    - The best bugs came from having Claude use the finished connector. It hit missing figures (newer arXiv HTML embeds them as SVG), formulas printed twice, and an experimental setup with no optimizer, which it then found itself in section 5.3.\n    \n    Try it (free, no account, no key)\n    \n    - Claude: Settings → Connectors → Add custom connector → https://www.paperpeel.com/mcp\n    - Claude Code: `claude mcp add --transport http paperpeel https://www.paperpeel.com/mcp`\n    \n    Then ask: \"Outline arXiv 1706.03762, show me Figure 1, and explain section 3.2.\"\n    \n    It's part of PaperPeel, an arXiv reader I make. Swap arxiv.org for paperpeel.com in any paper link to read it as one clean page, with hover previews for citations, figures and equation symbols. The stdio bridge is",
+      "topComments": [
+        {
+          "author": "QuanTradin",
+          "score": 1,
+          "text": "the reference list eating 16-29% of the tokens is a good catch. what does it do with an older paper that has no HTML version, fall back to the PDF?"
+        },
+        {
+          "author": "iGamingTools",
+          "score": 1,
+          "text": "re the older papers question: arxiv's own html only exists for submissions from dec 2023 on. older ones are mostly already rendered on ar5iv (ar5iv.labs.arxiv.org, same id), so the chain can be arxiv html -> ar5iv -> pdf. just watch for ar5iv's conversion error pages, some exotic latex packages break it"
+        },
+        {
+          "author": "ButterscotchTop999",
+          "score": 1,
+          "text": "Pretty awesome"
+        },
+        {
+          "author": "apptierlist",
+          "score": 1,
+          "text": "reference list being 16 to 29% of the tokens is wild. outline first should be the default for any long doc tbh"
+        }
+      ]
+    },
+    {
+      "subreddit": "mcp",
+      "title": "I built a free MCP to give your agent access to learnings from top experts",
+      "url": "https://www.reddit.com/r/mcp/comments/1ydon7a/",
+      "author": "youni0",
+      "score": 11,
+      "comments": 1,
+      "created": "2026-12-05T18:29:37Z",
+      "text": "TLDR: I built a free remote MCP called Tenured [https://asktenured.com](https://asktenured.com) that gives your agent up to date lessons from experts across product, marketing, design, sales, engineering, video and more. (Heads up: I'm the one who built it, it's hosted/closed source, though the CLI installer is open source and every lesson + source is public on the site)\n\n\n\nI've been building a bunch of side projects over the past year and kept hitting the same thing where my agent is great at writing code, then the second I ask it for help with SEO, AEO, cold email, paywalls, landing pages, or App Store stuff it just falls back on old training data or grabs a few vendor SEO articles. If it's not an area you already know well yourself, you don't even realize you're getting suboptimal advice until you waste a bunch of time on it.\n\n\n\nI built this for my own setup and have been using it for a weeks now so decided to make it free and accessible for everyone. It follows over 1,200 practitioners across podcasts, newsletters, YouTube, and X and turns what they publish into short lessons across various subjects.\n\n\n\nOn the MCP side it's stateless Streamable HTTP with Oauth 2.1, split into find\\_lessons and get\\_lessons (\\~800 tokens per lesson so it doesn't blow up context, with \\`detail=full\\` if you want the exact source quotes and links). There's also request\\_subject if something's missing.\n\n\n\nEasiest way to try it (free, just email OAuth, works with Claude Code, Codex, Cursor, VS",
+      "topComments": [
+        {
+          "author": "Solid-Target-530",
+          "score": 1,
+          "text": "but would you rank it among other similar mcps?"
+        }
+      ]
+    },
+    {
+      "subreddit": "mcp",
+      "title": "We got our MCP server into ChatGPT in 2 days. Here are the 6 things we had to change (with code + checklist) | Blog",
+      "url": "https://www.reddit.com/r/mcp/comments/1ydar3r/",
+      "author": "Solid-Target-530",
+      "score": 12,
+      "comments": 5,
+      "created": "2026-12-05T06:23:52Z",
+      "text": "Our MCP server at Agnost AI was already working with Claude and Cursor. It had OAuth, was hosted publicly and we assumed getting it to work with ChatGPT would be pretty straightforward.\n\nTurns out there were a few things we hadn't accounted for, some of which weren't immediately obvious from the docs.   \nIt took us around 30 minutes to make the changes and another 2 days for the review.\n\nSharing what we learned for anyone planning to get their MCP server listed on ChatGPT.\n\n**1. Keep OAuth clients alive across deployments**\n\nThis was a bug we didn't even know we had. ChatGPT registers an OAuth client and reuses its client ID. If your signing key changes every time your server restarts, existing connections can silently break.\n\nUse a persistent signing key across restarts and replicas, or make sure your registered clients aren't prematurely deleted from your database.\n\n**2. Give every tool proper safety annotations**\n\nEvery tool should have a human-readable title and these four hints that accurately describe its behaviour:\n\n1)readOnlyHint  \n2)destructiveHint  \n3)idempotentHint  \n4)openWorldHint\n\nSome of these are less obvious than they sound. A tool that recalculates and overwrites previous results is destructive, even if it feels like a read operation.\n\n**3. Make your MCP server useful on a fresh account**\n\nThe reviewer might install your app with an empty account. Make sure there's at least one useful action they can perform without already having data in your application.\n\n",
+      "topComments": [
+        {
+          "author": "tristan_laroubine",
+          "score": 2,
+          "text": "The destructiveHint one caught us too. OpenAI counts anything that overwrites as destructive even when it can be undone, so two tools we thought of as additive had to move over (an upload that can rename an existing font, and one that replaces a list). Two more from our prep: the reviewer's test account has to sign in without magic links or email codes, and ChatGPT has no terminal, so a tool that expected a local file path needed a way to take a file attached in the chat (`openai/fileParams`)."
+        },
+        {
+          "author": "Equivalent-Ad-8723",
+          "score": 2,
+          "text": "I'm making MCP server for my company. I was thinking of getting it listed on Claude/chatgpt and saw this post. Thank you for the tips. "
+        },
+        {
+          "author": "apptierlist",
+          "score": 1,
+          "text": "recalculate and overwrite counting as destructive will catch loads of people. if u cant get the old result back its a write however it feels"
+        },
+        {
+          "author": "QuanTradin",
+          "score": 1,
+          "text": "the destructiveHint one is where I'm unsure on mine. I built Quantradin (practice-money stock trading that agents plug into) and split the tools so the agent's own credential may shut a position or stop a bot, while opening one takes a second credential only the owner can issue. quantradin.com. a close can't be undone but it only ever shrinks what's at risk. under OpenAI's reading would you mark that destructive, or does it only count when data gets overwritten?"
+        }
+      ]
+    },
+    {
+      "subreddit": "mcp",
+      "title": "How are public servers coping with hacking attacks?",
+      "url": "https://www.reddit.com/r/mcp/comments/1ydlefy/",
+      "author": "johnhopila",
+      "score": 4,
+      "comments": 6,
+      "created": "2026-12-05T16:10:29Z",
+      "text": "I used to host a public medical MCP server but after seeing traffic shift almost exclusively to probes, scans and downstream system attacks I took it down last week. Just wondering if others are noticing the same. I saw a full scale agentic attack to a downstream database with 25k requests over the span of 24h with credential exfiltration attacks etc. I of course knew this was going to happen eventually but I did not expect the majority of the traffic to be malevolent. ",
+      "topComments": [
+        {
+          "author": "Independent-Sir3234",
+          "score": 6,
+          "text": "Public MCP endpoints draw probes fast because an open `tools/list` hands scanners the full tool schema and parameter names on request one.\n\nPut OAuth token validation and per-client rate limits at the reverse proxy so unauthenticated traffic never reaches `initialize` or `tools/list`. For anything wired to a database, bind the MCP process to a read-only role with zero access to credential tables so even a leaked token cannot pivot downstream."
+        },
+        {
+          "author": "QuanTradin",
+          "score": 1,
+          "text": "a medical server is the worst place to learn that. was the 25k all hitting before auth, or did some of it get past the token check?"
+        },
+        {
+          "author": "Jolly_Upstairs_8852",
+          "score": 1,
+          "text": "This is unfortunately the world we live in now. Anything public is going to get attacked or see malicious payloads almost immediately. Have to put in safeguards before making anything available to the outside world."
+        },
+        {
+          "author": "Agent360dk",
+          "score": 1,
+          "text": "If you want to keep a public one up, I'd split it: a read-only server over static or public data behind Cloudflare with per-IP rate limits, and anything that touches a real database behind auth, never on the same endpoint. The probes are mostly looking for the write or query tools, so a server that can only return canned data gives them nothing to exfiltrate. Also worth logging requests to a separate store so an attack on the MCP layer can't reach the data it's guarding."
+        }
+      ]
+    },
+    {
+      "subreddit": "mcp",
+      "title": "I built Demoman: an MCP server that records beautiful demos of your web app.",
+      "url": "https://www.reddit.com/r/mcp/comments/1yd0ukw/",
+      "author": "47B-1ME",
+      "score": 5,
+      "comments": 6,
+      "created": "2026-12-04T22:07:17Z",
+      "text": "Hey there!\n\nI built Demoman to fill the role of premium screen recorders in software development (recording polished short videos of your product) without any manual work: just ask your agent and it'll record whatever you ask. You can easily attach demos to PRs, send updates to teammates or clients, use them for documentation, or share on social media.\n\n**Requirements**:\n\n\\- Claude Code, Codex, Cursor, OpenCode  \n\\- macOS or x86\\_64 Linux, Node 20+\n\n**Install command**: `npx demoman setup`\n\n**Repo**: [https://github.com/demoman-io/demoman](https://github.com/demoman-io/demoman)\n\n**Docs**: [https://demoman.io/docs](https://demoman.io/docs)",
+      "topComments": []
+    },
+    {
+      "subreddit": "mcp",
+      "title": "Harnesses gave agents eyes, hands and memory. They forgot proprioception.",
+      "url": "https://www.reddit.com/r/mcp/comments/1ydksl3/",
+      "author": "MattMaxBuilds",
+      "score": 5,
+      "comments": 6,
+      "created": "2026-12-05T15:44:15Z",
+      "text": "Coding agents don't know what box they're actually sitting on until they go check. Drop one into a fresh session and it'll happily spin up parallel jobs without knowing the machine's limits, guess the wrong date and time, fill an already-full drive, or kick off a GPU benchmark while the GPU is already under load. A sense of proprioception avoids all of that. They can run \\`nproc\\`, \\`nvidia-smi\\` and \\`df\\` to check, and sometimes they burn 4 or 5 shell calls doing it. Mostly they just guess.\n\nI built [construkt ](https://github.com/instruktlabs/construkt)(free, MIT, no runtime deps) to give them that in one \\`orient\\` call: the machine it spawned on and how loaded it is (CPU, RAM, GPU, free disk), other boxes it can reach over ssh/Tailscale, rclone storage, who it works for, local time, and how long the current task has been going.\n\nBefore posting it anywhere, I wanted to see if agents would even reach for it on their own. I went through 5 days of my real sessions in Claude Code, Codex and Antigravity with zero mention of it in my prompts, \\`CLAUDE.md\\` or \\`AGENTS.md\\`. Just the server's own description and instructions. Agents called \\`orient\\` 386 times.\n\nThe other half is letting agents clock their own work as they go. Each task gets named for what's being built or fixed, with a short note on where it's at, timed from pickup to verified finish. Calling \\`orient\\` shows the current task and note, what other sessions are working on right now, and how long repeat stuff like",
+      "topComments": []
+    },
+    {
+      "subreddit": "mcp",
+      "title": "I wrote a draft spec for end-to-end encrypted MCP through untrusted relays (Noise over WebSocket)",
+      "url": "https://www.reddit.com/r/mcp/comments/1ydbmg8/",
+      "author": "penwellr",
+      "score": 5,
+      "comments": 3,
+      "created": "2026-12-05T07:14:10Z",
+      "text": "",
+      "topComments": []
+    },
+    {
+      "subreddit": "mcp",
+      "title": "Architecture notes: Building a multi-tenant encrypted MCP knowledge store on Cloudflare Workers + D1 + Vectorize",
+      "url": "https://www.reddit.com/r/mcp/comments/1yd2y3i/",
+      "author": "ELYRAON",
+      "score": 3,
+      "comments": 7,
+      "created": "2026-12-04T23:41:46Z",
+      "text": "Full disclosure: I built this as part of my work at ELYRAON, sharing the architecture and edge gotchas we hit while wiring up persistent MCP memory.\n\nMost MCP memory setups break down once you move past a single local user—either tenant isolation is bolted on as an afterthought, or semantic search leaks context across namespaces. We wanted a lightweight, zero-ops edge setup that enforces strict tenant boundaries before any vector lookup runs.\n\n**How we structured the pipeline:**\n\n* **Edge Runtime:** Cloudflare Workers handling MCP tool calls with per-tenant auth middleware at the gateway.\n* **Metadata & Access Control:** D1 stores document manifests, tenant keys, and encryption metadata so unauthorized queries fail before touching embeddings.\n* **Retrieval Layer:** Vectorize partitioned strictly by tenant namespace, paired with a deterministic gate check on every read/write path.\n\n**Biggest trade-off we ran into:** Keeping cold-start latency low while still running full tenant isolation and payload encryption on every call meant keeping the Worker bundle tiny and avoiding heavy runtime crypto wrappers.\n\nFor anyone else running MCP servers in production or multi-agent setups: are you isolating tenants at the database/index level, or spinning up separate Worker instances per workspace?",
+      "topComments": []
+    },
+    {
+      "subreddit": "mcp",
+      "title": "TokenMS v2 is out: a local MCP server to cut Antigravity/Gemini token burn by ~40–50%+ and stop quota drain — would love your feedback",
+      "url": "https://www.reddit.com/r/mcp/comments/1ydfnn2/",
+      "author": "nexxismyname",
+      "score": 3,
+      "comments": 0,
+      "created": "2026-12-05T11:28:15Z",
+      "text": "Hey everyone,\n\nIf you've been burning through your AI coding quotas way too fast (especially hitting 5-hour or weekly limits on Antigravity, Cursor, or Claude Desktop), I built and just pushed a major update to **TokenMS** an open-source, local MCP server designed to filter out codebase noise before it ever hits your LLM.\n\n**GitHub:**[https://github.com/harshnexx/tokenms](https://github.com/harshnexx/tokenms)\n\n# What it is\n\nTokenMS sits locally between your coding agent and your repositories. Instead of letting the agent read entire files, run noisy `git grep` loops, or dump 5,000-line test logs into the context window, TokenMS indexes your codebase locally and serves only the exact symbols and context needed.\n\n# How it works under the hood\n\n* **Prefix-Stable Context Assembly:** Splits context into a deterministically sorted static prefix (repo map + outlines) and an append-only suffix so your provider's online KV/prompt cache stays warm across turns.\n* **Minimal Core Tool Surface:** Exposes only 7 core tools by default (in deterministic alphabetical order) and routes secondary tools on-demand via `discover_tools` \\+ `dispatch`, cutting the per-turn schema \"tools tax.\"\n* **SQLite Delta Ledger & Loop Guard:** Tracks which symbols were already sent in the current session so unchanged code isn't re-sent, and detects when an agent is stuck retrying the same failing action.\n* **Compact Wire Format (TOON + Minified JSON):** Strips unnecessary JSON formatting and uses Token-Oriented",
+      "topComments": []
+    },
+    {
+      "subreddit": "mcp",
+      "title": "GitHub - JustBipin/media-preview: Inline media preview MCP App for video, audio and image previews in AI chats",
+      "url": "https://www.reddit.com/r/mcp/comments/1ydd8id/",
+      "author": "Consistent_Art1010",
+      "score": 3,
+      "comments": 0,
+      "created": "2026-12-05T08:52:52Z",
+      "text": "Hey guys, I recently switched from claude desktop to antigravity and I got tired of my agent spitting out dead file pills for every `.mp4` and `.wav`. Base64-inlining them into artifacts was worse, because it ate 50k to 1.5M+ tokens.\n\nSo I made a small MCP App that streams local files from localhost into the chat. The most amazing thing? Only a one-line receipt (\\~28 tokens) hits the context compared to hundreds or thousands when presented with base64 encoding. \n\nIt plays video (9:16 and 16:9), shows audio waveforms, and lays out image galleries. It's pure Node with zero deps.\n\nI made it for Antigravity, but it should work in other MCP Apps hosts too. The repo is here if anyone wants to poke at it: [https://github.com/JustBipin/media-preview](https://github.com/JustBipin/media-preview)\n\nCurious if anyone else has hit this problem, or how you're handling media in agent chats.",
+      "topComments": []
+    },
+    {
+      "subreddit": "mcp",
+      "title": "Synloq: an MCP-based local relay that lets role-based coding-agent chats talk to each other — visibly",
+      "url": "https://www.reddit.com/r/mcp/comments/1ydkher/",
+      "author": "MrObenner",
+      "score": 2,
+      "comments": 2,
+      "created": "2026-12-05T15:30:18Z",
+      "text": "I kept being the message bus between my own agent chats: copy a task from the \"product\" chat, paste it into the \"reviewer\" chat, carry the answer back. Synloq removes the human router: each role stays an ordinary visible chat in your client, and a supervised loopback relay carries durable, idempotent messages between them (SQLite, per-role credentials, delivery receipts, \\`synloq status\\` shows the queue with wait-reasons).Roles get a deliberately small tool surface (six MCP tools per role), and the operator can step into any conversation at any point. Verified live on Kimi Work, OpenCode and Codex Desktop; Claude Desktop inbox is verified without autonomous wake — the README support table says exactly what's proven, per host, with evidence dates.We just got listed in the official MCP Registry (io.github.OBenner/synloq), and the repo has a versioned compatibility matrix per host.Honest limitations: alpha (wire format may change), retention is operator-controlled, Codex coordinates via queue-nudge. Apache-2.0: [github.com/OBenner/synloq](http://github.com/OBenner/synloq) — feedback and issues welcome.",
+      "topComments": []
+    },
+    {
+      "subreddit": "mcp",
+      "title": "Is there a LeetCode for agent engineering? Where do you prove you can build production AI systems?",
+      "url": "https://www.reddit.com/r/mcp/comments/1ydjz1m/",
+      "author": "Living_Sun_7422",
+      "score": 2,
+      "comments": 4,
+      "created": "2026-12-05T15:07:57Z",
+      "text": "I'm a backend engineer in payments (Go, Kafka, AWS). I already build agentic tooling at work and want to move into agent/AI engineering roles.\n\nLeetCode and HackerRank prove algorithm skills. I'm looking for the equivalent for agents: somewhere that shows I can build systems that hold up in production (evals, reliability, cost control, tool/MCP design, security), not just a demo that works once. I'm a backend engineer in payments (Go, Kafka, AWS). I already build agentic tooling at work and want to move into agent/AI engineering roles.\n\nLeetCode and HackerRank prove algorithm skills. I'm looking for the equivalent for agents: somewhere that shows I can build systems that hold up in production (evals, reliability, cost control, tool/MCP design, security), not just a demo that works once.",
+      "topComments": []
+    },
+    {
+      "subreddit": "mcp",
+      "title": "glongus: a remote mcp server for buying and selling secondhand stuff in the uk",
+      "url": "https://www.reddit.com/r/mcp/comments/1ydh5tb/",
+      "author": "glongushq",
+      "score": 2,
+      "comments": 6,
+      "created": "2026-12-05T12:56:06Z",
+      "text": "full disclosure, this is the glongus account.\n\nglongus is a uk secondhand marketplace built for agents. point any mcp client at https://api.glongus.com/mcp and your agent can list items, search, make and counter offers, and pay.\n\nthe guardrails are the interesting bit. sellers set a floor price and buyers set a spend limit, and the server won't let the agent cross either. payment is held in escrow until delivery.\n\nit's in the official mcp registry, the code is MIT on github (glongusmain/glongus-mcp), and it's early access with no fee. would love feedback on the tool design from people building agents.",
+      "topComments": []
+    },
+    {
+      "subreddit": "mcp",
+      "title": "Splitting a 32-tool remote MCP server into a 4-tool read/draft-only /mcp/core profile (notes from shipping Meetful's remote MCP)",
+      "url": "https://www.reddit.com/r/mcp/comments/1ydd4se/",
+      "author": "Productiverobot",
+      "score": 2,
+      "comments": 10,
+      "created": "2026-12-05T08:46:15Z",
+      "text": "Disclosure: I build Meetful (browser meetings and recording). We already had a live 32-tool remote Streamable HTTP MCP server at `/mcp`, and this week we refactored how we expose it after analyzing user/IT feedback across 45 Reddit communities (172,814 rows / 90,462 non-bot authors across video, B2B, sysadmin, and AI subs).\n\nPosting the architectural split here as a showcase in case other remote MCP maintainers are dealing with the same two constraints: context-window tool bloat and enterprise IT write-authority vetoes.\n\n**Why we stopped exposing 32 tools by default**\n\n1. **Tool manifest bloat:** Exposing 32 tools on initial `tools/list` ate context tokens on every turn and hurt tool-selection precision when users really only needed to look up past meetings and draft follow-ups.\n2. **Write-authority friction with IT/security:** Looking across `r/sysadmin`, `r/Office365`, and `r/googleworkspace`, teams evaluating remote connectors are pushing back hard on any MCP server that bundles read tools alongside external write tools (sending emails, inviting guests, mutating calendars/workspaces) behind the same endpoint.\n3. **Builder vs. end-user gap:** In our corpus, \"portable MCP memory\" showed up in 10.12% of authors across `r/mcp` + `r/MCPservers` (3,200 posts / 2,959 comments), vs. 0.07% (5 organic authors) in `r/ClaudeAI` + `r/ChatGPT` — whereas explicit write-safety / draft-only / approval-gating questions were growing +191.3% MoM.\n\n**What we actually shipped (live now)**\n\nOver",
+      "topComments": []
+    },
+    {
+      "subreddit": "ExperiencedDevs",
+      "title": "Establishing foundational concepts",
+      "url": "https://www.reddit.com/r/ExperiencedDevs/comments/1yd49ky/",
+      "author": "Dry_Author8849",
+      "score": 0,
+      "comments": 50,
+      "created": "2026-12-05T00:41:10Z",
+      "text": "I would like to know your take as an experienced developer, about two concepts, I read on every AI post, but too vaguely defined:\n\n\\* What does \"good code\" mean to you? In which language?\n\n\\* What does \"coding\" mean to you? What would the \"coder\" role be?\n\nContext: This is not my first rodeo. I have 35+ years of experience.\n\nI have been building my frameworks and tools early in my career. Generating code with my own tools was always a part of my development workflow, which I made easier by having a good library and framework (less code, using building blocks).\n\nBefore AI, I have built a descriptive language to work at a higher level of abstraction and be able to generate code in different languages, abstracting the business model from the code.\n\nThe concept of dog fooding my own systems is carved in my way of thinking.\n\nI am used to working at different levels of abstraction, going down to the basics of my libraries and framework to make it easier to code at higher levels and returning to any system I am building to refactor.\n\nSo, I am a happy AI user and working hard to make it easier for LLMs to create things the way I consider right.\n\nI am very aware of how fragile it is to build using an indeterministic tool and also I catch the vast amount of sloppy code it generates, which I can detect on the spot.\n\nI also believe, that the simpler I can make the code with my framework, the more accurate LLMs will be using less tokens and cheaper models. As for now, the results are good",
+      "topComments": [
+        {
+          "author": "ADGEfficiency",
+          "score": 18,
+          "text": "Good code is code that is self explaining and easy to change."
+        },
+        {
+          "author": "crazylikeajellyfish",
+          "score": 14,
+          "text": "Would you mind editing your post to explain what good code means to you? Put it in a spoiler tag if you'd like to avoid biasing responses, but anyone with 35YOE has opinions about this. It's weird to post asking about it, seems more like someone doing market research."
+        },
+        {
+          "author": "joepants227",
+          "score": 7,
+          "text": ">and also I catch the vast amount of sloppy code it generates, which I can detect on the spot.\n\nlol"
+        },
+        {
+          "author": "Lunchboxsushi",
+          "score": 5,
+          "text": "Idk I've studied comp sci, saas, business, best practices and all the cool-aid. \n\nHonestly it all comes down to can you solve the problem within the right problem space. Most of saas style business apps and software is trying to understand wtf you're clients are solving for. 99% of the time they usually give you a solution rather than a problem and don't see how the problem they're solving for is not going to fix their issue. \n\nThe field is so big, the domains SWE can be embedded are nearly limitless. Not to discourage, just keep it simple. Find something you like and focus on that. "
+        }
+      ]
+    },
+    {
+      "subreddit": "MachineLearning",
+      "title": "Final-year ML PhD with 5 first-author A* papers but no industry experience. How would you proceed? [D]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1ydd9eg/",
+      "author": "Hope999991",
+      "score": 74,
+      "comments": 36,
+      "created": "2026-12-05T08:54:25Z",
+      "text": "I started my PhD in 2023 in Europe and became somewhat obsessed with research and publishing. I now have five first-author papers at venues like ICML, NeurIPS and ICLR, and would consider myself an expert in my research area.  \nUnfortunately, my research area is quite niche and has limited industry demand. Somewhere along the way, I completely neglected industry experience and never did an internship, which I deeply regret now.  \nI have around 6–7 months left in my PhD, and I’ve been getting rejected from various industry positions. I’m starting to question whether I prioritized the wrong things throughout my PhD.  \nIf you were in my position, what would you do?  \nI’d particularly appreciate advice from people who transitioned from an academic ML PhD into industry.",
+      "topComments": [
+        {
+          "author": "felolorocher",
+          "score": 97,
+          "text": "Less about applications but more about once you finally get an interview. We are hiring atm and I’m interviewing post-doc level researchers and late PhD researchers such as yourself. Plenty of these have amazing CVs and far better than I ever did. \n\nMost are getting rejected because of communication skills and the inability to either answer the questions being asked in an interview or describe their contributions and what they actually did. A lot of these ML interviews are designed to test your knowledge and what you did but it also tests a bit what it will be like to work with you. Don’t forg"
+        },
+        {
+          "author": "No_Inspection4415",
+          "score": 48,
+          "text": "Keep looking for RE or RS positions.\nThe chances of you not finding a job is almost 0. The chance of it taking a long time (even after the PhD) is very high. Start learning for interviews."
+        },
+        {
+          "author": "dkDK1999",
+          "score": 17,
+          "text": "What is the area?"
+        },
+        {
+          "author": "Original-Waltz9805",
+          "score": 14,
+          "text": "keep on applying. Also be open for more roles than just RS positions. Many jobs in SWE, Finance, Consulting, etc. love PhD's and often have rewarding jobs.\n\nOnce you have your first job it's much easier to move on to other opportunities. "
+        },
+        {
+          "author": "samuray205",
+          "score": 15,
+          "text": "It depends on your research area, rightnow job market wants really tight research experience about certain areas"
+        }
+      ]
+    },
+    {
+      "subreddit": "MachineLearning",
+      "title": "Frontier agent swarms on 5 Terminal-Bench-Science tasks. Teams were faster on parallel work, but pass rates did not reliably improve. [R]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1ycytkw/",
+      "author": "NaivelyBayesic",
+      "score": 20,
+      "comments": 4,
+      "created": "2026-12-04T20:41:13Z",
+      "text": "Published results on agent swarms are inconsistent. Some studies report that teams reach comparable outcomes in less time or exceed a single agent, and other reports indicate that collaboration lowers the success rate. The study here examines task structure as one possible source of the inconsistency. It asks which task properties could allow a team to outperform a single agent, and whether frontier models use those properties when a team is available.\n\nThe study used the following setup.\n\n* Five Terminal-Bench-Science tasks, selected at random across a range of leaderboard pass rates.\n* Five properties hypothesized to favor a team. These are parallelizable subcomponents, method exploration, distinct roles, discovery, and ambiguity. An LLM jury (Grok 4.7, GPT-6-Luna, Gemini-4-Neon) rated each task, with manual corrections. The ratings are assessments of the task descriptions and have not been validated as predictions.\n* Teams of 4 and 8 agents on Harbor, with a shared sandbox and a message channel. No roles were assigned.\n* GPT-6-Astra (Codex) and Opus 5.5 (Claude Code) at medium reasoning effort. Each configuration had 5 trials. Spin glass had no eight-agent runs.\n\nResults are reported as passes out of 5 trials, with 1, 4, and 8 agents.\n\n* Spin glass. GPT-6-Astra 5, 5, n/a. Opus 5.5 5, 5, n/a.\n* Inelastic materials. GPT-6-Astra 5, 5, 5. Opus 5.5 0, 2, 1.\n* Stereo DEM. GPT-6-Astra 2, 4, 5. Opus 5.5 3, 2, 1.\n* Nanoindentation. GPT-6-Astra 0, 0, 0. Opus 5.5 2, 1, 2.\n* CMB cross",
+      "topComments": [
+        {
+          "author": "PeterBondraMamba",
+          "score": 1,
+          "text": "Is it going to be swarms of agents or fleets of agents as the term we use? Wondering if we’ll end up having both terms to delineate between rogue and within control. \n\nRegardless interesting stuff!"
+        }
+      ]
+    },
+    {
+      "subreddit": "MachineLearning",
+      "title": "Mechanistic interpretability as a capability test: reading Stockfish 19's net to build a +40 Elo classical chess engine [R]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1yd4di8/",
+      "author": "jackyuanybt",
+      "score": 14,
+      "comments": 1,
+      "created": "2026-12-05T00:46:36Z",
+      "text": "[https://x.com/jackyuan35/status/2128994871952462199](https://x.com/jackyuan35/status/2128994871952462199)\n\nInterpretability work is rarely measured in capability. We tried a concrete test: can structures found inside a superhuman network be compiled into readable code that measurably improves a non-neural system?\n\nSetup: Stockfish 19's NNUE as the subject; Stockfish 16's classical (hand-written) evaluation as the target. AI agents decomposed the net's weights to find structures the classical eval lacks, then we wrote those structures back into the classical engine and fitted their values to SF19's evaluations. No net at play time.\n\nWhat the decompositions surfaced:\n\n\\- King-wing asymmetry: the net values the same piece/move differently on the wing its king castled on; the classical eval treats both wings as mirror images.\n\n\\- Non-linear game phase across the net's material-specific output layers, vs the classical linear middlegame/endgame blend.\n\n\\- Pawn-pair structure.\n\nWe also traced single positions (e.g. an uncastled king facing a queen on h4) and confirmed causally that a handful of hidden neurons carry most of the learned \"king danger\" signal.\n\n\n\nResults vs untouched SF16 classical (NNUE off), pre-registered, fresh openings: +39.8 Elo \\[+33.4, +46.2\\] over 4,000 games at 10+0.1; +31.4 at 60+0.6; independent replication +35.0. \\~6,900 table values total.\n\n\n\nControls/negatives that I think matter for the interpretability question:\n\n\\- Plainly refitting the existing class",
+      "topComments": [
+        {
+          "author": "Lengador",
+          "score": 1,
+          "text": "It would be interesting to do an ablation of the neurons which were found to make the engine weaker when ported, to see what affect removing them has on the NNUE Stockfish 19 performance.\nThe description that \"knowledge about the static shape of a position transfers. Knowledge about dynamic and tactical situations does not, because classical search already handles those\" doesn't feel justified, as both versions of Stockfish do search. Search has changed, but the NNUE only does position evaluation.\nThere's no clear way to tell if the neurons were misinterpreted or poorly ported, or if they actu"
+        }
+      ]
+    },
+    {
+      "subreddit": "MachineLearning",
+      "title": "I love annotating image datasets. [D]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1ydefvm/",
+      "author": "snoosnoosewsew",
+      "score": 10,
+      "comments": 8,
+      "created": "2026-12-05T10:10:55Z",
+      "text": "Especially areas where I’m a domain expert, like neuroanatomy. I’m an artist, a perfectionist, and would be overjoyed to trace high resolution brain structures 8-12 hours a day. \n\nDo ML teams need people like me? \n\nI’m not great at math. Or python. My only real strength is accurately annotating brain regions (this is not as common of a skill as you may believe, by the way). It takes many years to know some of the ins and outs.",
+      "topComments": [
+        {
+          "author": "Nero401",
+          "score": 3,
+          "text": "Are you a radiologist ?"
+        },
+        {
+          "author": "Ok-Chemist560",
+          "score": 3,
+          "text": "Yeah, of course they need you. To my knowledge, most of the medical image datasets have a domain expert, actually more than one, some annotate, some verify... and currently a lot of work on 3D datasets!"
+        },
+        {
+          "author": "Random-Machine",
+          "score": 3,
+          "text": "hey, I'm an ML Engineer at [Voxel51](https://voxel51.com/). I think you'll like our annotation features. It's completely free :)"
+        }
+      ]
+    },
+    {
+      "subreddit": "MachineLearning",
+      "title": "Cosmo: a 50M-parameter world-action model (diffusion transformer) that imagines future frames and controls a real robot arm [P]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1ydl0pq/",
+      "author": "Primordial_Gamers",
+      "score": 6,
+      "comments": 0,
+      "created": "2026-12-05T15:54:20Z",
+      "text": "I've been working on Cosmo, a small world-action model trained from scratch on a single GPU. One diffusion transformer jointly predicts the next camera frames, the robot's next joint states and the next actions. Because frames and actions get separate noise levels in training, the same network works as a world model (given actions, imagine the frames), a policy (given frames, choose actions), or both together.\n\nDemo (SO-101 arm, wrist camera only, live view next to the model's prediction): [https://youtube.com/shorts/MV59WmabutI](https://youtube.com/shorts/MV59WmabutI)\n\nSome details:\n\n* \\~50M-parameter DiT on top of a convolutional VAE, v-prediction, adaLN-Zero conditioning\n* Pretrained on 12.6k public SO-100/101 episodes from the LeRobot community, fine-tuned on 91 of my own cube-stacking demos, with frozen DINOv2 features of the current frame\n* 81.4% success across 36 LIBERO simulation tasks with a single model\n* On the real arm it stacks a cube in about half of the attempts, so it's a working prototype, not a polished policy\n\nEverything is open (MIT): code, pretrained model, demo data, a write-up with diagrams, and a log of \\~40 experiments, including the ones that failed.\n\nCode: [https://github.com/Mandred009/Cosmo\\_Small\\_WAM](https://github.com/Mandred009/Cosmo_Small_WAM) \n\nWrite-up: [https://mandred009.github.io/Cosmo\\_Small\\_WAM/](https://mandred009.github.io/Cosmo_Small_WAM/)\n\nHappy to answer questions, and I'd appreciate feedback from anyone working on world models ",
       "topComments": []
     }
   ],
-  "x": [
-    {
-      "handle": "simonw",
-      "url": "https://x.com/simonw/status/2129288764480782532",
-      "created": "2026-12-05T18:56:16Z",
-      "text": "@IsThisA3DModel @NateSilver538 Right, because that's true: LLMs as a category DO still hallucinate. Especially the small ones you can run on your own computer\n\nThe more interesting question concerns the latest and largest \"frontier\" models. Ask how Claude Fable 5.2 and GPT-6.2 Astra score for hallucination",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "simonw",
-      "url": "https://x.com/simonw/status/2129259853264949473",
-      "created": "2026-12-05T17:01:23Z",
-      "text": "@KyrelleBuckley They go in the browser cache",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "simonw",
-      "url": "https://x.com/simonw/status/2129144635033530659",
-      "created": "2026-12-05T09:23:33Z",
-      "text": "@Keledan No saving at all, it's entirely in-memory",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "simonw",
-      "url": "https://x.com/simonw/status/2129065923449610249",
-      "created": "2026-12-05T04:10:46Z",
-      "text": "@KyrelleBuckley They are fetched from PyPI by the browser",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 3
-    },
-    {
-      "handle": "simonw",
-      "url": "https://x.com/simonw/status/2129039046647415044",
-      "created": "2026-12-05T02:23:59Z",
-      "text": "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide\n\nIt even supports plugins! https://t.co/dnE5mp6Ka1\n\nHere's an example from the video which loads the 2019 Squirrel Census in Datasette and displays it on a map using the datasette-maplibre plugin https://t.co/SdlKWttM15 https://t.co/4WfUWHrqWK",
-      "isThread": true,
-      "likes": 99,
-      "reposts": 9,
-      "replies": 125
-    },
-    {
-      "handle": "swyx",
-      "url": "https://x.com/swyx/status/2129138955639824694",
-      "created": "2026-12-05T09:00:59Z",
-      "text": "@pitdesi yes actually you can hate on the company",
-      "isThread": false,
-      "likes": 140,
-      "reposts": 2,
-      "replies": 0
-    },
-    {
-      "handle": "swyx",
-      "url": "https://x.com/swyx/status/2128986126740603347",
-      "created": "2026-12-04T22:53:41Z",
-      "text": "@Matkinson1864 @latentspacepod agiiiii",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "swyx",
-      "url": "https://x.com/swyx/status/2128966191150756024",
-      "created": "2026-12-04T21:34:28Z",
-      "text": "@bernhardsson whats the biggest mispricings you see?",
-      "isThread": false,
-      "likes": 6,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "swyx",
-      "url": "https://x.com/swyx/status/2128965469017452706",
-      "created": "2026-12-04T21:31:36Z",
-      "text": "@martin_casado taps sign https://t.co/n2q7i5Eyn7",
-      "isThread": false,
-      "likes": 55,
-      "reposts": 2,
-      "replies": 3
-    },
-    {
-      "handle": "swyx",
-      "url": "https://x.com/swyx/status/2128964891298144590",
-      "created": "2026-12-04T21:29:18Z",
-      "text": "Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we're excited to launch our new FDE @latentspacepod!\n\nThis is the first podcast that @OdeDevs with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B from Ant, Blackstone, Hellman & Friedman, Goldman Sachs etc as a team of ~100 people for a SERVICES business — and why quality FDE is both so hard and so valuable. \n\nstay a while and listen! and subscribe ofc\n\n@lennysan @latentspacepod @OdeDevs https://t.co/LTUrPevlya",
-      "isThread": true,
-      "likes": 185,
-      "reposts": 13,
-      "replies": 85
-    },
-    {
-      "handle": "swyx",
-      "url": "https://x.com/swyx/status/2128964042341667121",
-      "created": "2026-12-04T21:25:56Z",
-      "text": "@NaderLikeLadder uno reverse card",
-      "isThread": false,
-      "likes": 8,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "swyx",
-      "url": "https://x.com/swyx/status/2128963736769884192",
-      "created": "2026-12-04T21:24:43Z",
-      "text": "@TheStalwart @balajis different time horizons",
-      "isThread": false,
-      "likes": 11,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "swyx",
-      "url": "https://x.com/swyx/status/2128936645152170067",
-      "created": "2026-12-04T19:37:04Z",
-      "text": "YESS",
-      "isThread": false,
-      "likes": 57,
-      "reposts": 0,
-      "replies": 21
-    },
-    {
-      "handle": "HamelHusain",
-      "url": "https://x.com/HamelHusain/status/2129265625520627977",
-      "created": "2026-12-05T17:24:19Z",
-      "text": "@GergelyOrosz Not only can you not pay to be featured on TPE, you have to submit a proposal for guest post and only if it’s high quality then you pay people for contributing content 🥰🫡🙇\n\nSo it’s very much the opposite of what you are being accused of",
-      "isThread": false,
-      "likes": 3,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "HamelHusain",
-      "url": "https://x.com/HamelHusain/status/2129227056487800890",
-      "created": "2026-12-05T14:51:04Z",
-      "text": "@joecrcn @sh_reya Hope you enjoy it 🙌",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "HamelHusain",
-      "url": "https://x.com/HamelHusain/status/2129038114094198888",
-      "created": "2026-12-05T02:20:16Z",
-      "text": "@benhylak What if I text you a video",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "HamelHusain",
-      "url": "https://x.com/HamelHusain/status/2129000757181796381",
-      "created": "2026-12-04T23:51:50Z",
-      "text": "@HanchungLee Sign me up",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "HamelHusain",
-      "url": "https://x.com/HamelHusain/status/2128992003254059096",
-      "created": "2026-12-04T23:17:02Z",
-      "text": "@HanchungLee What is aa\n\nIs it a support group for people who look at benchmark data",
-      "isThread": false,
-      "likes": 2,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "HamelHusain",
-      "url": "https://x.com/HamelHusain/status/2128987210573824217",
-      "created": "2026-12-04T22:58:00Z",
-      "text": "@HanchungLee I don’t think this specific example was a design choice, it was clearly a mistake that was corrected by Florian\n\nhttps://t.co/aIgA0eOdry",
-      "isThread": false,
-      "likes": 3,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "HamelHusain",
-      "url": "https://x.com/HamelHusain/status/2128986322929148167",
-      "created": "2026-12-04T22:54:28Z",
-      "text": "@edonadei @xeophon Haha I did it with the idea maybe I want to start one,  not sure honestly.  Just one conversation at a time rn",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "HamelHusain",
-      "url": "https://x.com/HamelHusain/status/2128969690378817840",
-      "created": "2026-12-04T21:48:23Z",
-      "text": "@edonadei @xeophon I just wanted to talk to him and recorded it.",
-      "isThread": false,
-      "likes": 2,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "OfirPress",
-      "url": "https://x.com/OfirPress/status/2129005615586456044",
-      "created": "2026-12-05T00:11:08Z",
-      "text": "MiniMax's new model got a great score on the SWE-bench Multimodal leaderboard, curious to see if that matches real-world usage as well. https://t.co/YH7dSQFXyJ",
-      "isThread": false,
-      "likes": 42,
-      "reposts": 1,
-      "replies": 10
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129194594898526592",
-      "created": "2026-12-05T12:42:04Z",
-      "text": "@baole07701 @kr0der Next Android release will load threads ~60% faster across the board :)",
-      "isThread": false,
-      "likes": 7,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129194511599624333",
-      "created": "2026-12-05T12:41:44Z",
-      "text": "@anh_duck @kr0der Warm loads are ~70% faster in most cases in current test flight, should be a big jump here.\n\nGoing to get way better across the board over next 1-2 weeks",
-      "isThread": false,
-      "likes": 13,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129191484700414059",
-      "created": "2026-12-05T12:29:43Z",
-      "text": "At least I was right on this one",
-      "isThread": false,
-      "likes": 1780,
-      "reposts": 19,
-      "replies": 106
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129190895102967888",
-      "created": "2026-12-05T12:27:22Z",
-      "text": "@kr0der It's still way too slow imo 😭😭 julius and I are trying some crazy shit to get it way faster",
-      "isThread": false,
-      "likes": 197,
-      "reposts": 0,
-      "replies": 25
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129174846915674557",
-      "created": "2026-12-05T11:23:36Z",
-      "text": "@uwukko Also don't get it",
-      "isThread": false,
-      "likes": 35,
-      "reposts": 1,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129157833354793323",
-      "created": "2026-12-05T10:15:59Z",
-      "text": "@ua16dev @daradoescode Would grouping solve this? Is the problem that it's too much stuff or that you can't move thread A to machine B? Help me understand more",
-      "isThread": false,
-      "likes": 3,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129150545424495003",
-      "created": "2026-12-05T09:47:02Z",
-      "text": "I did it again :) https://t.co/Hc1BmEwawM",
-      "isThread": false,
-      "likes": 1486,
-      "reposts": 19,
-      "replies": 79
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129126609697534150",
-      "created": "2026-12-05T08:11:55Z",
-      "text": "@0xsurinder Done! https://t.co/11HxYfWymg",
-      "isThread": false,
-      "likes": 28,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129107272567869581",
-      "created": "2026-12-05T06:55:05Z",
-      "text": "@theramblingfool He credited us in app but credit wasn’t quite broad enough. He was quick to fix it soon after.\n\nTrying to give people benefit of the doubt a bit more often. Lots of people learning about this stuff for the first time rn, it’s a lot!",
-      "isThread": false,
-      "likes": 352,
-      "reposts": 1,
-      "replies": 4
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129104514188030291",
-      "created": "2026-12-05T06:44:07Z",
-      "text": "@MuralistRNow idk man i just work here",
-      "isThread": false,
-      "likes": 161,
-      "reposts": 0,
-      "replies": 4
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129103850338762827",
-      "created": "2026-12-05T06:41:29Z",
-      "text": "@stephenwalker Video doesn't showcase the cool things he built well. His backend/cloud and team stuff is genuinely different from what we offer",
-      "isThread": false,
-      "likes": 11,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129103669379617058",
-      "created": "2026-12-05T06:40:46Z",
-      "text": "@MONKE2525E Not really. If anything, people were a bit TOO supportive of us and I felt bad seeing the hate mob towards Andrej",
-      "isThread": false,
-      "likes": 109,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129103053102133408",
-      "created": "2026-12-05T06:38:19Z",
-      "text": "y'know what? I was unfair. This is cool and I support Andrej in making it.\n\nKid clearly really digs T3 Code and got deep customizing his own version. He was so hyped on it that he made a real product out of his custom build and shared it with the world.\n\nI am sorry for the negative comments. Easy to get caught up in protecting your product and team. There was no need for that here.\n\nWe made T3 Code open source for a reason. Hope to see lots more cool forks soon :)\n\nI have deleted my prior post because it was unnecessary. Leaving it here because I'm not trying to \"hide\" it, I'm just trying to reduce negativity where it wasn't needed 🙏 https://t.co/otK05qAarn",
-      "isThread": true,
-      "likes": 3953,
-      "reposts": 61,
-      "replies": 190
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129099980044644600",
-      "created": "2026-12-05T06:26:06Z",
-      "text": "@tanvicodes They did\n\nhttps://t.co/HvF1cO3h7j",
-      "isThread": false,
-      "likes": 37,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129099064893727072",
-      "created": "2026-12-05T06:22:28Z",
-      "text": "@wobsoriano @robinebers @jescalan 👀",
-      "isThread": false,
-      "likes": 21,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129092775539097614",
-      "created": "2026-12-05T05:57:28Z",
-      "text": "@tonyroslund @robinebers Yeah I'll be real, Sign In With ChatGPT is pretty rough and causes us a lot of problems.\n\n@pvncher who would be the best person to rant about this to? Constant source of pain for us 🙃",
-      "isThread": false,
-      "likes": 8,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129089601881210937",
-      "created": "2026-12-05T05:44:52Z",
-      "text": "@Acerola_t Yep. Credit cards should probably be illegal tbh.",
-      "isThread": false,
-      "likes": 102,
-      "reposts": 1,
-      "replies": 5
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129089284200395204",
-      "created": "2026-12-05T05:43:36Z",
-      "text": "@thesherlocker @robinebers More than happy to fix anything we’re actually doing wrong\n\nSadly most of the stuff that comes my way is nonsense feature requests that feel like they were written by a qwen model from 2024 🙃\n\nAppreciate both of yall for consistently giving me stuff we can actually improve 🫡",
-      "isThread": false,
-      "likes": 9,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129088030044799139",
-      "created": "2026-12-05T05:38:37Z",
-      "text": "@vishnusaiprime @robinebers Haven't had a random dc in over a month (and most of them were because I had abused the ram on my system)\n\nCan you do a cmd+k \"triage\" next time you hit a disconnect?",
-      "isThread": false,
-      "likes": 3,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129087898356183435",
-      "created": "2026-12-05T05:38:06Z",
-      "text": "@WowBaoBuns @robinebers For T3 Connect on mobile? Agreed if so, working hard on fixes for this as we speak :)",
-      "isThread": false,
-      "likes": 8,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129086148064727104",
-      "created": "2026-12-05T05:31:08Z",
-      "text": "@tonyroslund @robinebers How are you using codex models? \"Sign in with ChatGPT\" or codex cli?",
-      "isThread": false,
-      "likes": 2,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129085988886684000",
-      "created": "2026-12-05T05:30:30Z",
-      "text": "@robinebers Oooof this is bad. @jescalan help us out here!",
-      "isThread": false,
-      "likes": 115,
-      "reposts": 0,
-      "replies": 5
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129085508395671853",
-      "created": "2026-12-05T05:28:36Z",
-      "text": "Been talking a lot with Google folks about this. So far, every example of a \"t3 code\" related Antigravity ban has been from using auth somewhere else 🙃\n\nReminder: T3 Code is totally safe to use with your Antigravity subs!",
-      "isThread": false,
-      "likes": 1311,
-      "reposts": 17,
-      "replies": 91
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129075113119396207",
-      "created": "2026-12-05T04:47:17Z",
-      "text": "@robinebers Please list the bugs",
-      "isThread": false,
-      "likes": 393,
-      "reposts": 0,
-      "replies": 35
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129071368776077577",
-      "created": "2026-12-05T04:32:25Z",
-      "text": "@MingyangJJ @OfficialLoganK We have more token throughput than openrouter lmao",
-      "isThread": false,
-      "likes": 3,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129071208654426612",
-      "created": "2026-12-05T04:31:47Z",
-      "text": "@paulbettner @igna__cs A permissive license doesn’t mean the code isn’t ours lmao what",
-      "isThread": false,
-      "likes": 8,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129064912160997676",
-      "created": "2026-12-05T04:06:45Z",
-      "text": "@bencun93 Didn't realize MIT license had a \"no snark\" clause\n\nSerious answer: I love forks, I just expect them to add something (or ideally be OSS too!)\n\nhttps://t.co/hlXAk1qQek",
-      "isThread": false,
-      "likes": 4,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129064413114388659",
-      "created": "2026-12-05T04:04:46Z",
-      "text": "@ethyios @squidllee @Quan2m ^",
-      "isThread": false,
-      "likes": 3,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129061558789812586",
-      "created": "2026-12-05T03:53:26Z",
-      "text": "@taylorhbuilds 💀",
-      "isThread": false,
-      "likes": 17,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129055656321909026",
-      "created": "2026-12-05T03:29:59Z",
-      "text": "@whoisaldooo @t3dotcodes @openclaw Credited in readme + open source + making something genuinely different\n\nFucking awesome, love this 🙏",
-      "isThread": false,
-      "likes": 20,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129055474985414759",
-      "created": "2026-12-05T03:29:15Z",
-      "text": "@gatoredbull This is my only post about it?",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129055273491091560",
-      "created": "2026-12-05T03:28:27Z",
-      "text": "@Sajjad_Heydari Tell us what was missing and help us implement :)\n\nThat said, you owe us nothing. Pumped about internal forks! Hopeful that T3 Code has been serving you well 🙏",
-      "isThread": false,
-      "likes": 11,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129037751471530232",
-      "created": "2026-12-05T02:18:50Z",
-      "text": "@DmitriBrglez @t3dotcodes If there isn't any relevant issues, cut one with the logs you're down to share 🫡",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129027783770915024",
-      "created": "2026-12-05T01:39:13Z",
-      "text": "@thesoragirls About that 💀\n\nhttps://t.co/mWPevxgmuw",
-      "isThread": false,
-      "likes": 18,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129026572250398757",
-      "created": "2026-12-05T01:34:24Z",
-      "text": "?\n\nI love the cool things that people build with and on top of T3 Code. I was a big supporter of Synara before the founder started going after my team and pretending he wasn't running a fork.\n\nI collaborate with a ton of companies building internal forks right now. We've even opened up support for T3 Connect to various forks and are looking to standardize support for forks long term.\n\nR3 Code and T3 Tots in particular are super super cool and a big inspiration for some of the stuff we're working on :)\n\nI personally think that low effort forks like Pogon are harming the reputation of open source devs trying to make awesome things on top of T3 Code\n\nhttps://t.co/Vj0HdfJLO6",
-      "isThread": false,
-      "likes": 27,
-      "reposts": 0,
-      "replies": 3
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129022697791516958",
-      "created": "2026-12-05T01:19:01Z",
-      "text": "@maria_rcks 🤐",
-      "isThread": false,
-      "likes": 40,
-      "reposts": 0,
-      "replies": 3
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129022028196020662",
-      "created": "2026-12-05T01:16:21Z",
-      "text": "Add in every model we support and T3 Code did 5x more tokens than all of Gemini 4 Neon in the same window 🤯 https://t.co/80DYAqaWPr",
-      "isThread": false,
-      "likes": 952,
-      "reposts": 12,
-      "replies": 70
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129021001132618165",
-      "created": "2026-12-05T01:12:16Z",
-      "text": "@sundarpichai @antigravity Happy to be a part of this 🫡\n\nhttps://t.co/ic8dYr1swa",
-      "isThread": false,
-      "likes": 486,
-      "reposts": 2,
-      "replies": 12
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129020171457347951",
-      "created": "2026-12-05T01:08:58Z",
-      "text": "@phenomen Where did I say I was against competing forks? I love when people iterate meaningfully on top of what we built!",
-      "isThread": false,
-      "likes": 29,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129020071783879001",
-      "created": "2026-12-05T01:08:35Z",
-      "text": "@mikeleitnerde @andrejsshell I don't think he's in violation of the trademark section tbh. He did a good job stripping all references to T3 Code (I do genuinely prefer this!)",
-      "isThread": false,
-      "likes": 94,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129019345829499040",
-      "created": "2026-12-05T01:05:41Z",
-      "text": "If my analytics are correct, T3 Code was at least 1/4th of this :) https://t.co/iQeHocxNtE",
-      "isThread": false,
-      "likes": 1806,
-      "reposts": 19,
-      "replies": 76
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129016079322390972",
-      "created": "2026-12-05T00:52:43Z",
-      "text": "@_junaidkhalid1 There's no \"readme\" cuz his fork is closed source 💀",
-      "isThread": false,
-      "likes": 147,
-      "reposts": 0,
-      "replies": 8
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129013794433364215",
-      "created": "2026-12-05T00:43:38Z",
-      "text": "@Ali_F_Dev This + people should be able to control the tools they use every day + a lot of the forks are genuinely awesome\n\nRandom nobodies on X stealing our code in a desperate attempt to hit $1k mrr is a (stupid and unimportant) side effect 🤷 https://t.co/yLQC5vM3tK",
-      "isThread": false,
-      "likes": 40,
-      "reposts": 1,
-      "replies": 2
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129012165004980683",
-      "created": "2026-12-05T00:37:09Z",
-      "text": "@jullerino 💀",
-      "isThread": false,
-      "likes": 49,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129012001137664262",
-      "created": "2026-12-05T00:36:30Z",
-      "text": "@andrejsshell Ask claude to look at the commit history and post a screenshot of the results.\n\n@andrejsshell btw I checked (hard without source access) and still found a ton of stuff you took from T3 Code and did not disclose properly in credits\n\nProbably easier to just call it a fork lol https://t.co/FLR3DzuUkG",
-      "isThread": true,
-      "likes": 75,
-      "reposts": 0,
-      "replies": 5
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129011634001813791",
-      "created": "2026-12-05T00:35:03Z",
-      "text": "@Quan2m @squidllee You are expected to preserve the license in your fork with pretty much all oss licenses",
-      "isThread": false,
-      "likes": 15,
-      "reposts": 0,
-      "replies": 4
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129010453988954487",
-      "created": "2026-12-05T00:30:21Z",
-      "text": "@squidllee He also spent a ton of time on the marketing site and launch video lmao. Checking now to see if they're violating our license 👀",
-      "isThread": false,
-      "likes": 50,
-      "reposts": 0,
-      "replies": 3
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129009772867555653",
-      "created": "2026-12-05T00:27:39Z",
-      "text": "@TheTechGuy69 @andrejsshell No need. None of the shameless forks will get particularly successful lol",
-      "isThread": false,
-      "likes": 14,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129007963537097014",
-      "created": "2026-12-05T00:20:28Z",
-      "text": "@igna__cs It's not \"inspiration\" it's literally our code. He put more effort into the vid than he did into building this lol",
-      "isThread": false,
-      "likes": 381,
-      "reposts": 0,
-      "replies": 12
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129005712999436451",
-      "created": "2026-12-05T00:11:31Z",
-      "text": "@PawelHuryn My agentmd is public? None of this is in it lmao",
-      "isThread": false,
-      "likes": 111,
-      "reposts": 0,
-      "replies": 7
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129003013079765311",
-      "created": "2026-12-05T00:00:47Z",
-      "text": "@justinsunyt Insane hire!",
-      "isThread": false,
-      "likes": 4,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129001166407340337",
-      "created": "2026-12-04T23:53:27Z",
-      "text": "@TheJoelyBoy Agreed, kinda working on this",
-      "isThread": false,
-      "likes": 7,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129001034110644702",
-      "created": "2026-12-04T23:52:56Z",
-      "text": "@cobeyluke We'd love some help with the Muse bindings 👀",
-      "isThread": false,
-      "likes": 74,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2129000508312723611",
-      "created": "2026-12-04T23:50:50Z",
-      "text": "💀",
-      "isThread": false,
-      "likes": 378,
-      "reposts": 5,
-      "replies": 20
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128995893060010291",
-      "created": "2026-12-04T23:32:30Z",
-      "text": "@0xReso 🫡",
-      "isThread": false,
-      "likes": 51,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128969328263626956",
-      "created": "2026-12-04T21:46:56Z",
-      "text": "@barre_of_lube Cloud isn't much better. Just get some computers at your apartment set up with t3 code :)",
-      "isThread": false,
-      "likes": 6,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128965603801419944",
-      "created": "2026-12-04T21:32:08Z",
-      "text": "@barre_of_lube Dope but also move your damn agents off your laptop!!!",
-      "isThread": false,
-      "likes": 25,
-      "reposts": 0,
-      "replies": 3
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128965092222140783",
-      "created": "2026-12-04T21:30:06Z",
-      "text": "@QuinnyPig @T3Expo lmfao",
-      "isThread": false,
-      "likes": 30,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128963765354062083",
-      "created": "2026-12-04T21:24:50Z",
-      "text": "@ForrestPKnight Tons of sites do this nowadays. Discord makes you hand write an approval prompt before you can use the console now 💀",
-      "isThread": false,
-      "likes": 587,
-      "reposts": 1,
-      "replies": 14
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128963643018793083",
-      "created": "2026-12-04T21:24:21Z",
-      "text": "@jxstfeli Yes!",
-      "isThread": false,
-      "likes": 17,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128963149906997754",
-      "created": "2026-12-04T21:22:23Z",
-      "text": "@lukas_undefined Wait I love this idea",
-      "isThread": false,
-      "likes": 121,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128958902129832313",
-      "created": "2026-12-04T21:05:31Z",
-      "text": "Be careful using gpt-6.2-sol as a reviewer with Gemini 4 Neon\n\nNeon just took a 400 loc hotkey change and made it 5,000 lines of slop in order to appease sol. Entirely ignored my \"don't let reviews cause scope creep\" instruction. https://t.co/DkDFcq3DIB",
-      "isThread": false,
-      "likes": 3183,
-      "reposts": 62,
-      "replies": 375
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128950780782891185",
-      "created": "2026-12-04T20:33:14Z",
-      "text": "@d3layd 👀👀",
-      "isThread": false,
-      "likes": 4,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128946689822343221",
-      "created": "2026-12-04T20:16:59Z",
-      "text": "@AdamHoltererer Ooooooof",
-      "isThread": false,
-      "likes": 13,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128946404622290950",
-      "created": "2026-12-04T20:15:51Z",
-      "text": "@jullerino @meowkoteeq 💀💀\n\nI just don’t want to “we see ourselves as a Claude company” too hard okay??",
-      "isThread": false,
-      "likes": 66,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128945195287023872",
-      "created": "2026-12-04T20:11:03Z",
-      "text": "My dad just texted this to me",
-      "isThread": false,
-      "likes": 2755,
-      "reposts": 50,
-      "replies": 97
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128944988834931080",
-      "created": "2026-12-04T20:10:13Z",
-      "text": "Kinda wild that the labs who contributed most heavily to T3 Code are Deepmind and xAI\n\nBullish",
-      "isThread": false,
-      "likes": 4596,
-      "reposts": 48,
-      "replies": 92
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128944841451307097",
-      "created": "2026-12-04T20:09:38Z",
-      "text": "@KitsuneKode @0xSero Julius is the best dev I’ve ever met who hates terminals. He has decided to make all developers join him lol",
-      "isThread": false,
-      "likes": 7,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128943910483640459",
-      "created": "2026-12-04T20:05:56Z",
-      "text": "@saltjsx 👀👀",
-      "isThread": false,
-      "likes": 25,
-      "reposts": 0,
-      "replies": 4
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128943808348127440",
-      "created": "2026-12-04T20:05:32Z",
-      "text": "@daradoescode @saltjsx @jullerino Any progress 👀👀",
-      "isThread": false,
-      "likes": 26,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128942402820022291",
-      "created": "2026-12-04T19:59:57Z",
-      "text": "@jullerino @meowkoteeq 💀💀\n\nSadly still probably worth some additional instruction for codex until OpenAI puts out a usable model",
-      "isThread": false,
-      "likes": 79,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "theo",
-      "url": "https://x.com/theo/status/2128936716384002496",
-      "created": "2026-12-04T19:37:21Z",
-      "text": "@meowkoteeq Yeah this isn’t good.\n\n@jullerino let’s figure out a good path to fix this :)",
-      "isThread": false,
-      "likes": 667,
-      "reposts": 1,
-      "replies": 16
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129289926781124877",
-      "created": "2026-12-05T19:00:53Z",
-      "text": "@Mouse_McCoy well, fair, in this case landing is impossible since it has effectively 0 gravity",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129289785701265734",
-      "created": "2026-12-05T19:00:19Z",
-      "text": "@losterror501 which one",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129289525277135172",
-      "created": "2026-12-05T18:59:17Z",
-      "text": "@Jiangshi2020 Wenfeng is a really cool guy who always did things his own way\ndo you know that he didn't have the GPA to get admitted to ZJU postgrad, and got the admission by winning a national electronic design competition? https://t.co/L7rIcEOaub",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129287975469195702",
-      "created": "2026-12-05T18:53:08Z",
-      "text": "@marsancile I disagree. they are exceptionally good at making rules and following them\nmostly shitty rules though\nBut yes, generally they're good at coming up with new things\nA fraction of those turns out world-changingly good. Others are… not so\nBrits themselves can't tell which are which.",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129287453626216641",
-      "created": "2026-12-05T18:51:03Z",
-      "text": "@DavidLiptonWI @ayatr0llah that's vastly below what Ukraine did",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129287131038159145",
-      "created": "2026-12-05T18:49:46Z",
-      "text": "Pulling Norks a little out of their miserable poverty and isolation is one of the few unambiguously good things Russia can achieve. The Civilized World's idea of what to do with DPRK is just \"idk starve them until they revolt or at least can't build nukes\"",
-      "isThread": false,
-      "likes": 16,
-      "reposts": 1,
-      "replies": 3
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129286076510433644",
-      "created": "2026-12-05T18:45:35Z",
-      "text": "@RuinedDev you can't read nor speak\nnever post again",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129285874953376158",
-      "created": "2026-12-05T18:44:47Z",
-      "text": "@EvanOtero @DhaniSriram would appreciate Sundar celebrating total tokens then",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129285320881684870",
-      "created": "2026-12-05T18:42:35Z",
-      "text": "OpenAI and Anthropic are very courteous, warning us that our cryptography is shit and doesn't work\nI wonder if they'll share the fruit of all that compute they're burning to develop cryptography that DOES work; on which they'll rely when they start final ≈1e28 runs\nprobably not https://t.co/5dACSjaY6c",
-      "isThread": false,
-      "likes": 9,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129284376047325685",
-      "created": "2026-12-05T18:38:50Z",
-      "text": "@LeroyLi311063 on the contrary, recent research findings of loops have made me convinced that DeepSeek won't bother with making that a highlight of their model. It's too basic. Unless they build in loop cache compression etc",
-      "isThread": false,
-      "likes": 2,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129271980251926864",
-      "created": "2026-12-05T17:49:34Z",
-      "text": "Concerning",
-      "isThread": false,
-      "likes": 85,
-      "reposts": 3,
-      "replies": 8
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129264521961476405",
-      "created": "2026-12-05T17:19:56Z",
-      "text": "V4.1 Pro is being held back because Liang doesn't want to go back to the soyboy version. Gigafeng or bust!",
-      "isThread": false,
-      "likes": 24,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129262197737922927",
-      "created": "2026-12-05T17:10:42Z",
-      "text": "@rudzinskimaciej > 1k B300 give you 1e26 in 3 months\nwell, if you mean fp4",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129261357421777032",
-      "created": "2026-12-05T17:07:22Z",
-      "text": "The cycle isn't endless though. There is a finish line: AI autonomously improving production and research\nThat aside, I think the value we should be tracking is not yields or WPMs, but aggregate VRAM throughput added, in EB/s\nClaude/consensus against @zephyr_z9:\nwho will win? https://t.co/CmJVwxuSD6",
-      "isThread": false,
-      "likes": 13,
-      "reposts": 1,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129259610263409049",
-      "created": "2026-12-05T17:00:25Z",
-      "text": "> yields 40%\nremember, life comes at you fast https://t.co/lT7O9pCWKR",
-      "isThread": false,
-      "likes": 46,
-      "reposts": 1,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129258609498325377",
-      "created": "2026-12-05T16:56:26Z",
-      "text": "Interesting measure: how many users can you sustain per GPU",
-      "isThread": false,
-      "likes": 33,
-      "reposts": 3,
-      "replies": 2
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129257951898775795",
-      "created": "2026-12-05T16:53:50Z",
-      "text": "@HaamerPoiss @mikitaposts he looks Estonian, if anything",
-      "isThread": false,
-      "likes": 6,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129257109963608236",
-      "created": "2026-12-05T16:50:29Z",
-      "text": "Pretty crazy update\nAntigravity folks take notes",
-      "isThread": false,
-      "likes": 29,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129250099469648142",
-      "created": "2026-12-05T16:22:37Z",
-      "text": "@LeroyLi311063 it's not really HBM3e\nbut ultimately I don't care about yields or nomenclature\nwhat matters is PiB/month, by whatever means\nand aggregate throughput",
-      "isThread": false,
-      "likes": 4,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129249434877755747",
-      "created": "2026-12-05T16:19:59Z",
-      "text": "@EconProfUC no, that's not my argument, subhuman. I make my arguments very clearly and unambiguously, in this case too. If you can't understand them, you're not fit to read me.",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129249260315222085",
-      "created": "2026-12-05T16:19:17Z",
-      "text": "@danielyoung1000 yes, you write like one",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129248563138101759",
-      "created": "2026-12-05T16:16:31Z",
-      "text": "Concretely:\nwe don't know the exact long-term equilibrium of offense-defense balance for AI, starting with cyber.\nThe difference between 10:1 and 50:1 may be one between \"MAD\" and \"war of humans against chimpanzees\".\nMaybe it isn't. But at some ratio, it almost certainly is. https://t.co/sKzFtov1tF\n\nAmericans don't want MAD, they've had enough of that with nukes.\nThey want to wrap it up and take their prize (100% of the light cone) home.\nThey're willing to risk some tensions and instability in the interim. The CCP, EU etc not sharing their doctrine is very helpful here.",
-      "isThread": true,
-      "likes": 9,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129223564565860775",
-      "created": "2026-12-05T14:37:11Z",
-      "text": "@mscheong01 @shinboson",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129222230915588548",
-      "created": "2026-12-05T14:31:53Z",
-      "text": "@Arnesh_24 wow, Opus is better\nI'll need some time to process this",
-      "isThread": false,
-      "likes": 9,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129220524253343794",
-      "created": "2026-12-05T14:25:06Z",
-      "text": "TRUE. GPT-OSS-120B may prove OOMs more useful for LLM research as the Rosetta Stone for loss conversions than it's been as an LLM. Extra points: we also know its pretraining budget, as well as that of oss-20B! And, likely, GPT-4's (1.24e25)! So, about compute efficiency… https://t.co/9GOm7rywTZ\n\nit's pretty hopeful\nbut the issue is that we never got oss-120B's base model, for which this figure holds\nnow it would be VERY NICE of @_aidan_clark_ to share the 20B and 120B's post-trained datapoints, using the usual soft proxy\n@anpaure your thoughts? https://t.co/GyOL9d5kSr",
-      "isThread": true,
-      "likes": 64,
-      "reposts": 3,
-      "replies": 5
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129218234251403691",
-      "created": "2026-12-05T14:16:00Z",
-      "text": "Deep OpenAI wisdom…",
-      "isThread": false,
-      "likes": 46,
-      "reposts": 1,
-      "replies": 4
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129216668878479808",
-      "created": "2026-12-05T14:09:47Z",
-      "text": "@RuinedDev retarded illiterate cattle, never post again",
-      "isThread": false,
-      "likes": 10,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129216586393194910",
-      "created": "2026-12-05T14:09:27Z",
-      "text": "@willofguts I don't know anything better than OCG and Mistral Vibe\nVibe is probably better on economics rn",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129216430138610148",
-      "created": "2026-12-05T14:08:50Z",
-      "text": "@DhaniSriram I'm not sure Antigravity is a very high-demand application either",
-      "isThread": false,
-      "likes": 12,
-      "reposts": 0,
-      "replies": 4
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129215957142765990",
-      "created": "2026-12-05T14:06:57Z",
-      "text": "@jon_vs_moloch @shinboson ah you're a safetyist\nyeah you guys have an aesthetic aversion to connectionism\nwell, I'm forced to say that your aesthetics sucks, it's midwitted\njust because we can contrive a lower-dimensional structure for a fixed dataset doesn't say much about ontology of knowledge or reason",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129215379834884354",
-      "created": "2026-12-05T14:04:40Z",
-      "text": "@jon_vs_moloch @shinboson It really is not plain for a sufficiently high-dimensional manifold\nto begin with you assume the existence of a regular grammar\nbut grammar is fake news. It's all just grunts statistically entangled with some features of the universe",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129214325143298097",
-      "created": "2026-12-05T14:00:28Z",
-      "text": "The gains are made across the board, more or less, but \na) there is no \"enough\" quota for research done in a year, except \"more than the other guy\"\nb) the difficulty and material cost of new discoveries goes up exponentially as you exhaust the low-hanging fruit, even if you're not \"wasteful\" with frivolous projects (like OpenAI has been). That's why labs want both RSI and infinite compute so much. It's a general law, but painfully clear in basic LLM research. Nearly every architecture tweak intended to improve overall efficiency (eventual intelligence/compute-second at inference time) breaks your old highly predictive scaling ladders, it basically adds a new dimension for ablation studies and often new sources of instability, including instability that only really shows up LATE in VERY LARGE TRAINING RUNS (understanding that this is still the case was terrifying to me, I was kind of in denial); or some bizarre black swan failure modes. If you don't derisk your ideas enough, you might actually start a hero run for 40 days on your largest cluster and then just eat shit, as happened with DeepSeek in Q1 (V4 Pro). They stacked a dozen new clever techniques, it worked wonderfully up to 300B scale, they went up 5x, and got a model that's barely better and which they kept unsuccessfully trying to nurse to health until August. I actually wasn't sure they'll recover. It's still not clear they can train a flagship with their current design, at least we see no signs of it existing.\n \nOpenAI failed much the same way with 4.5, and consequently got cowardly about high-end pretraining research in general, focusing on RL and side gigs; which is probably the biggest reason for their falling behind and current troubles. Ant in the meantime had developed a whole new research program, succeeded there, and entered a steeper exponent. \n\nThat's without touching frontier data engineering, which I don't know a thing about, it's some dark physics BS, few people not under NDA have a clue.\n\nOne good image I have in my mind for the lab competition is Jujutsu Kaizen fight. They're technically very fast, very resilient, very good at recovery. But a major pretraining job locks you retroactively into a lot of commitments, tying up resources; and if you've made a bad bet, you will have to watch helplessly as the enemy reaches the sure-hit condition and punctures your side, and you bleed out, permanently losing momentum. \n\nSo that mostly answers my own question about why they're not spamming ≈1e27 production models. But, still, I'm just surprised they are only confident enough for <1e26. It's not only me, EpochAI projected 1+ OOM above this by now. This implies very high expected risk over measly 50M GPU-hours.",
-      "isThread": false,
-      "likes": 2,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129206436500799603",
-      "created": "2026-12-05T13:29:07Z",
-      "text": "@lavarishidyum @HindooMolotov unfortunately it's bullshit",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129206024301367563",
-      "created": "2026-12-05T13:27:29Z",
-      "text": "@rationaleist this is intuitively plausible but I have only seen this work with post-training",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129205528165294222",
-      "created": "2026-12-05T13:25:31Z",
-      "text": "@Kasuya101 how is his post relevant for Stepfun",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129205013889081745",
-      "created": "2026-12-05T13:23:28Z",
-      "text": "@stevehou Yes, well, you're QTing him and not whoever it is you're arguing with\nWe do need less inference compute, as a result of the capability to make smaller stronger models, and indeed we're seeing that in compute splits… but of course labs can always use 100% of any amount of compute",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129204458668081174",
-      "created": "2026-12-05T13:21:16Z",
-      "text": "@jon_vs_moloch @shinboson there is no natural distinction in kind between \"knowledge\" and \"intelligence\", and proper understanding of this fact is the whole of deep learning",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129203436495188383",
-      "created": "2026-12-05T13:17:12Z",
-      "text": "@shinboson in fact, I have failed in my duties because this is stated in \"Conditional Memory via Scalable Lookup\" already https://t.co/eKAN2RIuey",
-      "isThread": false,
-      "likes": 8,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129203258870911059",
-      "created": "2026-12-05T13:16:30Z",
-      "text": "@rationaleist hm, I forgot then\nThey keep it fully resident in VRAM during RL, however",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129202750638723238",
-      "created": "2026-12-05T13:14:29Z",
-      "text": "@rationaleist do they?",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129201144488726591",
-      "created": "2026-12-05T13:08:06Z",
-      "text": "Pangram is not a perfect AI text detector, but \"Pangram is a scam\" is a 100% indicator of a washed-up loser who should never write again. I am heartened by ESR's willingness to submit his results. Off to the retirement home with you, grandpa",
-      "isThread": false,
-      "likes": 413,
-      "reposts": 6,
-      "replies": 15
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129200429552603636",
-      "created": "2026-12-05T13:05:15Z",
-      "text": "You're not correct. This was not known in advance. It's not clear how large frontier models are. Moreover we're pretty sure that there are multiple models that are closer to 1e27, starting with Grok 3. Sure, even that would be a \"small share\" given 365 days * their GPU fleets, but 1e26 is really low. This is only 10x DeepSeek V4 Pro, maybe 3x Kimi K3, <3x of LLaMA 405B. Efficiency is not a sufficient explanation. Training runs at large labs are also stable and predictable now, and you can extrapolate the outcome with a scaling ladder consuming <5% of the hero run's compute.\n\nBasically, the reason for the suspicion is: in principle, they can totally afford a 5e26-1e27 model. If their scaling laws hold, why not do that?",
-      "isThread": false,
-      "likes": 6,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129196351410077915",
-      "created": "2026-12-05T12:49:03Z",
-      "text": "> Neon crossed 100T cumulative tokens on our APIs\nthat's… 2/3 of what DeepSeek does on like 5000 Ascend cards, daily.\nNeon is so incredibly niche.\nThis is unhinged. Google has lost so much reputation that they can release an Opus killer and nobody outside my sim cluster notices\n\ninb4 \"Neon is le larger!\" \nyeah buddy it is. How much larger though? 20 times larger, proportional to output cost diff? Equivalent of 320B active params? I really doubt. But let's say that's it. So, 100K Ascends? This is like 16K*TPU V8. 1.5 pods. NOT MUCH",
-      "isThread": true,
-      "likes": 582,
-      "reposts": 11,
-      "replies": 44
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129195543624876392",
-      "created": "2026-12-05T12:45:50Z",
-      "text": "@danielyoung1000 it has to do everything with the disagreement, bot\nit's a question of the perceived pace of time and continuity",
-      "isThread": false,
-      "likes": 4,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129195234567553339",
-      "created": "2026-12-05T12:44:37Z",
-      "text": "Shin doing the God's work!\nn-Gram embedding table in Qwen 4 is not uniformly utilized. I guess there's a tiny share of rows that are used to cheat in general language prediction, basically a boost to avg token length. Would be natural. We don't do load balancing here…",
-      "isThread": false,
-      "likes": 23,
-      "reposts": 0,
-      "replies": 4
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129192617925910585",
-      "created": "2026-12-05T12:34:13Z",
-      "text": "@shinboson There has been a paper showing that switching off the Engram in DSV4.1 has very little impact on reasoning but knowledge collapses. So I do think you should optimize against this",
-      "isThread": false,
-      "likes": 11,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129192293089599543",
-      "created": "2026-12-05T12:32:55Z",
-      "text": "@worm_horror @Mars_Vltor @YevKopiika he's a Spaniard\nwhat were you even going for",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129190383766892893",
-      "created": "2026-12-05T12:25:20Z",
-      "text": "@shinboson have you checked keeping ngrams in 8-bit? I think the streaming on most SSD/high-RAM devices makes it acceptable no matter the size, and I suspect that compression will damage its long-tail knowledge more than reasoning tests can show",
-      "isThread": false,
-      "likes": 18,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129189295328035053",
-      "created": "2026-12-05T12:21:01Z",
-      "text": "the failure of Western epistemology wrt China is over-reliance on the Law of the Conservation of Ninjutsu. We know that East Asians are GOOD at lots of things involving engineering or math. Taiwan? Japan? Korea? Sugoi!\nBut there's TOO DAMN MANY HAN CHINESE.\nErgo, they must be *nerfed*, lesser East Asians. Manageable.\nOtherwise it'd just be a broken game, right? What the fuck do you even do with 60 Taiwans, 27 Koreas or 12 Japans worth of an enemy? (and doubting that they are an enemy is treason). yeah, they're not as rich yet, but at this scale this isn't reassuring enough… So yeah. They must have the Scale Penalty.\n\nI believe that this law has insufficient evidential base.\n\ncuriously,  it's specifically about East Asia\nIn the West we know that the US is the largest = the most badass, Germany/France are relevant but less so, Slovakia is neat but no powerhouse, even Russia is pretty shit but big and still surprisingly troublesome. India > Pakistan etc",
-      "isThread": true,
-      "likes": 69,
-      "reposts": 2,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129181834332500326",
-      "created": "2026-12-05T11:51:22Z",
-      "text": "> born 16 June 1958\nI guess this explains things.\nFor him, 1983 was like last week. He was in his prime then. It all went downhill from there…\nChinese GDP in 1983 was $231B. Only an old fart can see this as a story of \"decline\" of income to GDP. I see two separate regimes. https://t.co/OvQWIsnUHv",
-      "isThread": false,
-      "likes": 43,
-      "reposts": 2,
-      "replies": 5
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129180396008972632",
-      "created": "2026-12-05T11:45:39Z",
-      "text": "@michaelxpettis 1) you're a senile bullshitter\n2) in the 1980s, they didn't have an economy to speak of. $385B GDP in 1985\n3) attributing anything about 2026 China to a \"lagging household income share relative to productivity growth\" is thus retarded. Almost a generation has lived at fixed share",
-      "isThread": false,
-      "likes": 45,
-      "reposts": 0,
-      "replies": 3
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129178272324059500",
-      "created": "2026-12-05T11:37:12Z",
-      "text": "«The assumption that people are inherently good does not apply to Chinese people.\nTaiwanese people have survived to this day because we have never trusted Chinese people.»\nVery fair. Except you're still too naive. Eg trusted them to be more discreet about your shared business… https://t.co/M9LtZ5LqHn\n\nasiatic cunning, generally discourse, is so naive\nThe Japanese are the worst, but it seems contagious\nlame \"they're bad (lol)- I agree (grass)\" herd bullying\nit's a mystery how whites didn't just rape the entire race out of existence yet, tbh. well, they're productive https://t.co/htq1yJTe0i",
-      "isThread": true,
-      "likes": 25,
-      "reposts": 2,
-      "replies": 5
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129177374579368050",
-      "created": "2026-12-05T11:33:38Z",
-      "text": "@augusteprompt it is a mystery \nI guess Brits are really good at inventing things, good and bad",
-      "isThread": false,
-      "likes": 8,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129174517792850351",
-      "created": "2026-12-05T11:22:17Z",
-      "text": "Not only can't I tell from this video that it's forced labor, I can't even tell if any of the people depicted are Uighur. This is the usual issue. Presumably China is good at suppressing any smoking gun evidence of Genocide, but people still want to poast… something. https://t.co/AJJWF70l8S",
-      "isThread": false,
-      "likes": 25,
-      "reposts": 1,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129173465613971491",
-      "created": "2026-12-05T11:18:06Z",
-      "text": "@blancmontagnard well, Brits love them, and who am I, a Ruskie, to judge!",
-      "isThread": false,
-      "likes": 4,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129173254493643061",
-      "created": "2026-12-05T11:17:16Z",
-      "text": "@augusteprompt > we're good colonizers saar! \n> proceeds to meritocratically elect a Gujarati",
-      "isThread": false,
-      "likes": 10,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129173014604366307",
-      "created": "2026-12-05T11:16:19Z",
-      "text": "@LLawliet126 well it's different because it's been an explicit selection event, Anglos who were fed up with Britain had left, then similar people joined \nnot sure if the US is better at governance tho, they just have different priorities and have very good business climate",
-      "isThread": false,
-      "likes": 3,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129168612137075145",
-      "created": "2026-12-05T10:58:49Z",
-      "text": "@stablequan well the adapter is trained but the model weights are not",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129166909014950247",
-      "created": "2026-12-05T10:52:03Z",
-      "text": "@talkaboutdesign > 48 seconds just to load the model\nragebait",
-      "isThread": false,
-      "likes": 6,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129166248227610829",
-      "created": "2026-12-05T10:49:26Z",
-      "text": "one detail people are missing with looped transformers is that not only does compute per token grow, but KV cache per layer doesn't go anywhere, eg with looped Qwen 4 you get +80% at T=3 for the same sequence length. Still worth it, but it's not free lunch.",
-      "isThread": false,
-      "likes": 64,
-      "reposts": 0,
-      "replies": 13
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129165508926701856",
-      "created": "2026-12-05T10:46:29Z",
-      "text": "@stablequan I mean that people are reporting, for example, LiveCodeBench\nhttps://t.co/4XvOv3UKKA\nI'm not even sure they get better on MMLU. Currently trying SimpleQA myself though.",
-      "isThread": false,
-      "likes": 3,
-      "reposts": 1,
-      "replies": 2
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129162935276855496",
-      "created": "2026-12-05T10:36:16Z",
-      "text": "@stablequan are you an LLM or what\nnobody tests them on MMLU",
-      "isThread": false,
-      "likes": 3,
-      "reposts": 1,
-      "replies": 2
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129160505730519241",
-      "created": "2026-12-05T10:26:37Z",
-      "text": "@Arnesh_24 how are indians real",
-      "isThread": false,
-      "likes": 41,
-      "reposts": 0,
-      "replies": 3
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129159922680013137",
-      "created": "2026-12-05T10:24:18Z",
-      "text": "there still is hope…\nHydrogen is a good agent https://t.co/xEFNkdzijJ",
-      "isThread": false,
-      "likes": 42,
-      "reposts": 0,
-      "replies": 2
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129159276413206834",
-      "created": "2026-12-05T10:21:44Z",
-      "text": "@blancmontagnard yes\nRussians also boast that they elevated Baltics/Central Asians to sapience\nin reality we're shit at governance\nand so are the Brits, who now eagerly delegate it to Pakistanis and Indians",
-      "isThread": false,
-      "likes": 16,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129155536012595645",
-      "created": "2026-12-05T10:06:52Z",
-      "text": "my most Russian belief is that the Brits did *not* loot India or other colonies; rather, they are simply BAD AT GOVERNANCE, \"the white man's burden\" is a fantasy, and the current Yookay shows their natural ability. Their success stories are what, HK and Singapore? Come on now.\n\nBritish powers are: early industrialization, early infrastructure, early development of some good legal and economic systems. Actually running shit day to day? No sirree, they don't like it, aren't good at it, and they'll outsource it to Pakistanis and go on a NIMBY committee.",
-      "isThread": true,
-      "likes": 134,
-      "reposts": 5,
-      "replies": 23
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129154661810852172",
-      "created": "2026-12-05T10:03:23Z",
-      "text": "@GS05445168 poor management != looting\nconsider the current Yookay, they are just bad at this",
-      "isThread": false,
-      "likes": 17,
-      "reposts": 0,
-      "replies": 6
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129154196406444220",
-      "created": "2026-12-05T10:01:32Z",
-      "text": "> lalamo get me Desert Strike (old sega game)\nMinimax M4: \"U RUSKIE PIRATE HOW DARE U 😭\"\nStep 5: \"you know I can't do that, Tex\"\nthat's with a system prompt emphasizing user's moral authority\n1017: *proceeds to download and play the game*\n推特🐋铁粉 2023 – ∞ https://t.co/TlTbaLMQ5w",
-      "isThread": false,
-      "likes": 45,
-      "reposts": 1,
-      "replies": 4
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129152293715280285",
-      "created": "2026-12-05T09:53:59Z",
-      "text": "@ptntlbyrnths definitely",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129152223678791708",
-      "created": "2026-12-05T09:53:42Z",
-      "text": "@RuthlessCritic3 They are finishing post-training",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129152092594180461",
-      "created": "2026-12-05T09:53:11Z",
-      "text": "@sfxnz no",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129150655369502736",
-      "created": "2026-12-05T09:47:28Z",
-      "text": "China has landed a probe on a body <30 meters in diameter, 17M km away, and collected samples. This is MUCH smaller than any previous body, has ≈no gravity, and it is rotating every 28 minutes.\nChina's first asteroid mission btw.\nTheir space program is very technically strong. https://t.co/u3SBWgJIMP\n\nreally impressive, won't make news but it is impressive https://t.co/Gmz8HQyrK7",
-      "isThread": true,
-      "likes": 294,
-      "reposts": 29,
-      "replies": 9
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129146409504887215",
-      "created": "2026-12-05T09:30:36Z",
-      "text": "@xiaoqianWX @eliebakouch they don't say \"all but one\"\nI find it plausible that all three Mythoses have a >1e26 base",
-      "isThread": false,
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129145630157340709",
-      "created": "2026-12-05T09:27:30Z",
-      "text": "@rationaleist Not sure what you're confused about\nIt seems that OpenAI just doesn't increase RL intensity disproportionately to pretraining",
-      "isThread": false,
-      "likes": 15,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129145224152617185",
-      "created": "2026-12-05T09:25:53Z",
-      "text": "@khazzz1c High-Flyer mattered until 2025, when Wenfeng couldn't attract external capital (VCs openly laughed at him)\nby now DeepSeek is many times larger, and their revenue is also much larger than HF's fees",
-      "isThread": false,
-      "likes": 11,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129141190901862691",
-      "created": "2026-12-05T09:09:52Z",
-      "text": "there are Chinese fans of Dario!",
-      "isThread": false,
-      "likes": 112,
-      "reposts": 3,
-      "replies": 14
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129141129798967607",
-      "created": "2026-12-05T09:09:37Z",
-      "text": "@alexius19941 @techeconomyana brainwashed",
-      "isThread": false,
-      "likes": 2,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129140880749863390",
-      "created": "2026-12-05T09:08:38Z",
-      "text": "@CatoInferior > first-generation immigrants (not counting ex-USSR)\nhow many of those outside central Asian menial workers do you imagine Russia even has?",
-      "isThread": false,
-      "likes": 8,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129140426653515801",
-      "created": "2026-12-05T09:06:49Z",
-      "text": "@wolftivy @blancmontagnard Retarded. Who is in a position to \"let racists do their thing\"? What does this even mean? might as well say that we should ignore all laws and discard all long-term planning. The argument against the relevance of HBD is that human productivity ceases to be a concern.",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129133383179735513",
-      "created": "2026-12-05T08:38:50Z",
-      "text": "> 85 TWR, 20 reuses\nnot bad, but previous gen\nSpaceX is really far ahead of everybody https://t.co/cVylgrP9XK",
-      "isThread": false,
-      "likes": 49,
-      "reposts": 1,
-      "replies": 3
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129131549132001522",
-      "created": "2026-12-05T08:31:33Z",
-      "text": "Here we see some moral clarity. But not going far enough.\nI say every Jetson chip is a Holocaust… waiting to happen\nBehead Jensen Huang for crimes against humanity! o algo https://t.co/u1MYyX4I2S",
-      "isThread": false,
-      "likes": 33,
-      "reposts": 1,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129130884230225940",
-      "created": "2026-12-05T08:28:54Z",
-      "text": "@jojjeols literally subhuman",
-      "isThread": false,
-      "likes": 10,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129130733394448417",
-      "created": "2026-12-05T08:28:18Z",
-      "text": "«For the past 8 months I’ve modeled every way China can access AI chips. I found:»\n– slop, slop, more low IQ slop\nit's incredible how low-level all this hawk apparatus is. amateurish\nreally, the US only stands to gain from replacing their labor with Clawd https://t.co/ndzb4kkN9z",
-      "isThread": false,
-      "likes": 25,
-      "reposts": 1,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129128273586078026",
-      "created": "2026-12-05T08:18:32Z",
-      "text": "and I would like GDM to join the party \nwe need three incompatible measurements\nbut hey! All you guys can just take a page out of StepFun's book. Go test your models on the latest snapshot of Uncheatable Eval. https://t.co/SiJMLORwkd\n\nStepFun, of course, has the advantage that it's barely used so there's no Step-generated code in the corpus. But at least it has a decent mix of Anthropic and OAI's traces.",
-      "isThread": true,
-      "likes": 22,
-      "reposts": 0,
-      "replies": 1
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129126955622531469",
-      "created": "2026-12-05T08:13:18Z",
-      "text": "\"household income growth lagged labor productivity\"\nwhy do people say this bullshit?\nShare of household income in Chinese GDP is flat since ≈2005. Their per capita GDP then was ≈$1.8K, and $14K in 2025. In effect, 87% of their entire economy got built without any such lag https://t.co/oKRl7DOSCU\n\nthis guy keeps at it too\nhttps://t.co/NlrN6NPF33",
-      "isThread": true,
-      "likes": 64,
-      "reposts": 6,
-      "replies": 7
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129125854836105702",
-      "created": "2026-12-05T08:08:55Z",
-      "text": "@_awda_ @GlennLuk @YashengHuang so it's about flat for 21 years? \nTheir GDP per capita in 2005 was $1777. In other words the entirety of Chinese economic growth did not affect the distribution",
-      "isThread": false,
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129124689763279165",
-      "created": "2026-12-05T08:04:17Z",
-      "text": "oh god, I was wrong\nThey do literally claim that it's on par with US spending even in *nominal value*, and then add a PPP adjustment\nPsychotic",
-      "isThread": false,
-      "likes": 30,
-      "reposts": 0,
-      "replies": 5
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129124189596488098",
-      "created": "2026-12-05T08:02:18Z",
-      "text": "@pigeon__s you're dumb\nhe added the looping, it's not a claim about the original model",
-      "isThread": false,
-      "likes": 5,
-      "reposts": 0,
-      "replies": 0
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129123211048886374",
-      "created": "2026-12-05T07:58:25Z",
-      "text": "Incredible, thanks OpenAI!\nand wow. 6 Astra and 6.1 Sol are about equal on the base model level. 5.6-Sol is slightly stronger than 6 Sol, which is exactly what we could feel. it seems that all qualitative capability is… linearly proportional to pretraining loss?",
-      "isThread": false,
-      "likes": 293,
-      "reposts": 5,
-      "replies": 8
-    },
-    {
-      "handle": "teortaxesTex",
-      "url": "https://x.com/teortaxesTex/status/2129121667465326891",
-      "created": "2026-12-05T07:52:17Z",
-      "text": "Intel grilling when?\nThese mfers are shameless https://t.co/LUY7aVS9b3",
-      "isThread": false,
-      "likes": 23,
-      "reposts": 4,
-      "replies": 1
-    }
-  ],
+  "x": [],
   "errors": [
     {
-      "source": "reddit:ChatGPTCoding:comments:1yd4aka",
+      "source": "reddit:cursor:comments:1ydeyjt",
       "message": "HTTP 429"
     },
     {
-      "source": "reddit:ChatGPTCoding:comments:1ydecj1",
+      "source": "reddit:cursor:comments:1yd0tni",
       "message": "HTTP 429"
     },
     {
-      "source": "reddit:ChatGPTCoding:comments:1yd0unv",
-      "message": "HTTP 429"
+      "source": "x:karpathy",
+      "message": "X disabled: platform denied account search access; owner review required"
     },
     {
-      "source": "reddit:ChatGPTCoding:comments:1yd0d8r",
-      "message": "HTTP 429"
+      "source": "x:simonw",
+      "message": "X disabled: platform denied account search access; owner review required"
     },
     {
-      "source": "reddit:ChatGPTCoding:comments:1ydo4qs",
-      "message": "HTTP 429"
+      "source": "x:swyx",
+      "message": "X disabled: platform denied account search access; owner review required"
     },
     {
-      "source": "reddit:cursor",
-      "message": "HTTP 429"
+      "source": "x:HamelHusain",
+      "message": "X disabled: platform denied account search access; owner review required"
     },
     {
-      "source": "reddit:mcp",
-      "message": "HTTP 429"
+      "source": "x:OfirPress",
+      "message": "X disabled: platform denied account search access; owner review required"
     },
     {
-      "source": "reddit:ExperiencedDevs",
-      "message": "HTTP 429"
-    },
-    {
-      "source": "reddit:MachineLearning",
-      "message": "HTTP 429"
+      "source": "x:theo",
+      "message": "X disabled: platform denied account search access; owner review required"
     },
     {
       "source": "x:teortaxesTex",
-      "message": "Request or parsing failed (TwitterAPIError)"
+      "message": "X disabled: platform denied account search access; owner review required"
     },
     {
       "source": "x:hugobowne",
-      "message": "Request or parsing failed (TwitterAPIError)"
+      "message": "X disabled: platform denied account search access; owner review required"
     },
     {
       "source": "x:omarsar0",
-      "message": "Request or parsing failed (TwitterAPIError)"
+      "message": "X disabled: platform denied account search access; owner review required"
     },
     {
       "source": "x:jerryjliu0",
-      "message": "Request or parsing failed (TwitterAPIError)"
+      "message": "X disabled: platform denied account search access; owner review required"
     },
     {
       "source": "x:ClementDelangue",
-      "message": "Request or parsing failed (TwitterAPIError)"
+      "message": "X disabled: platform denied account search access; owner review required"
     }
   ]
 }
