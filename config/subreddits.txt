@@ -1,0 +1,8 @@
+LocalLLaMA
+ClaudeCode
+ClaudeAI
+ChatGPTCoding
+cursor
+mcp
+ExperiencedDevs
+MachineLearning

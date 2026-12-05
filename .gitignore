@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.log
+logs/
+cache/
+.cache/
+__pycache__/
+*.pyc
+.venv/
+.ssh/
+*.pem
+*.key
+preflight/

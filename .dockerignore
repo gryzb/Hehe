@@ -1,0 +1,10 @@
+.env
+.env.*
+.git
+logs
+cache
+.cache
+.ssh
+*.pem
+*.key
+preflight
