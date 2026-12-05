@@ -1,0 +1,28 @@
+[Unit]
+Description=Read-only Reddit and X daily signal collection
+Requires=docker.service
+After=docker.service network.target
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+WorkingDirectory=/opt/cto-neuro-signals
+Environment=DOCKER_CONFIG=/run/cto-neuro-signals/docker-cli
+RuntimeDirectory=cto-neuro-signals
+RuntimeDirectoryMode=0700
+ExecStart=/usr/bin/docker compose --project-directory /opt/cto-neuro-signals --env-file /etc/cto-neuro-signals/runtime.env -f /etc/cto-neuro-signals/compose.yaml run --name cto-neuro-signals-scheduled --rm -T --no-deps collector
+ExecStopPost=/bin/sh -c 'if /usr/bin/docker inspect cto-neuro-signals-scheduled >/dev/null 2>&1; then /usr/bin/docker rm --force cto-neuro-signals-scheduled >/dev/null; fi'
+TimeoutStartSec=50min
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/cto-neuro-signals
+RestrictAddressFamilies=AF_UNIX
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=cto-neuro-signals
+LogRateLimitIntervalSec=1min
+LogRateLimitBurst=200

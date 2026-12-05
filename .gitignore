@@ -1,5 +1,6 @@
 .env
 .env.*
+.env*
 !.env.example
 *.log
 logs/
@@ -8,7 +9,11 @@ cache/
 __pycache__/
 *.pyc
 .venv/
+.collector.lock
 .ssh/
 *.pem
 *.key
 preflight/
+signals/*.tmp
+*.swp
+*~

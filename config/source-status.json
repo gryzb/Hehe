@@ -27,11 +27,18 @@
   "x": {
     "tool": "twitter-cli",
     "version": "0.9.0",
-    "method": "memory-only downstream client, user timeline",
+    "method": "memory-only downstream client, date-bounded SearchTimeline read query and selective TweetDetail reads",
     "handle": "karpathy",
     "returnedRecords": 20,
-    "approachesUsed": 1,
-    "coverageLast24HoursAndThreads": "not yet verified"
+    "approachesUsed": 2,
+    "coverageLast24HoursAndThreads": "not yet verified",
+    "searchProbe": {
+      "handle": "teortaxesTex",
+      "records": 20,
+      "requestsIncludingBootstrap": 3
+    },
+    "enabled": false,
+    "reason": "Platform search denied with LatestTabSrpDenySuspendedUsers; secondary-account review required; no further account requests"
   },
-  "sourceGate": "awaiting owner confirmation before collector implementation"
+  "sourceGate": "methods approved; X disabled under task fallback rule"
 }

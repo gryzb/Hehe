@@ -1,0 +1,12 @@
+[Unit]
+Description=Daily CTO Neuro signals at 07:30 Asia/Ho_Chi_Minh
+
+[Timer]
+OnCalendar=*-*-* 00:30:00 UTC
+Persistent=true
+AccuracySec=1s
+RandomizedDelaySec=0
+Unit=cto-neuro-signals.service
+
+[Install]
+WantedBy=timers.target

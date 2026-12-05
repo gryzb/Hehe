@@ -1,0 +1,47 @@
+name: cto-neuro-signals
+services:
+  collector:
+    image: ${SIGNALS_IMAGE:-cto-neuro-signals:1.0.0}
+    pull_policy: never
+    build:
+      context: .
+      dockerfile: Dockerfile
+    user: "${SIGNALS_UID:?Set signals host UID}:${SIGNALS_GID:?Set signals host GID}"
+    working_dir: /work
+    command: ["--root", "/work"]
+    environment:
+      HOME: /tmp/cto-neuro-signals
+      TZ: UTC
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+      GIT_TERMINAL_PROMPT: "0"
+    volumes:
+      - type: bind
+        source: /opt/cto-neuro-signals
+        target: /work
+      - type: bind
+        source: /opt/cto-neuro-signals/.env
+        target: /work/.env
+        read_only: true
+      - type: bind
+        source: /var/lib/cto-neuro-signals/ssh
+        target: /var/lib/cto-neuro-signals/ssh
+        read_only: true
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,noexec,size=64m,mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 128
+    mem_limit: 512m
+    cpus: 1.0
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+    restart: "no"
+    networks: [signals]
+networks:
+  signals:
+    name: cto-neuro-signals-net
