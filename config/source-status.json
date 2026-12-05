@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-12-05T18:25:45.062316+00:00",
+  "reddit": {
+    "rss": {
+      "httpStatus": 404,
+      "entries": 0
+    },
+    "rdtCli": {
+      "version": "0.4.2",
+      "httpStatus": 403
+    },
+    "selectedMethod": "curl_cffi with Chrome TLS impersonation and memory-only reddit_session cookie",
+    "curlCffiVersion": "0.17.0",
+    "listing": {
+      "subreddit": "LocalLLaMA",
+      "sort": "top",
+      "period": "day",
+      "httpStatus": 200,
+      "posts": 15
+    },
+    "comments": {
+      "sort": "top",
+      "httpStatus": 200,
+      "topLevelComments": 5
+    }
+  },
+  "x": {
+    "tool": "twitter-cli",
+    "version": "0.9.0",
+    "method": "memory-only downstream client, user timeline",
+    "handle": "karpathy",
+    "returnedRecords": 20,
+    "approachesUsed": 1,
+    "coverageLast24HoursAndThreads": "not yet verified"
+  },
+  "sourceGate": "awaiting owner confirmation before collector implementation"
+}

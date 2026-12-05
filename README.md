@@ -29,3 +29,9 @@ Pinned versions, manual run commands and cookie maintenance instructions will be
 - Agent-Reach 1.5.0 has `doctor --json`, but no `channels` subcommand. Upstream 1.6.1 changed these channels to browser-based tools, so it is not used for this env-only deployment.
 - CLI help confirms `rdt sub LocalLLaMA -s top -t day -n 15 --json` and `rdt read POST_ID -s top -n 5 --json`.
 - Auth helpers which save Reddit credentials or extract browser cookies will not be called. The downstream Python clients accept credentials in memory; the collector will use only read methods. No browser profiles or credential.json files are created.
+
+## Source check result
+
+See `config/source-status.json`. Reddit RSS returned HTTP 404. The rdt-cli HTTP transport returned HTTP 403 with the session, while curl_cffi 0.17.0 with Chrome TLS impersonation returned HTTP 200 for the same session: 15 daily top posts and 5 top-level comments. The collector will use authenticated read-only Reddit JSON requests through curl_cffi, not the incompatible rdt-cli HTTP transport. Credentials remain in `.env` and process memory only.
+
+X user timeline access returned 20 records for `karpathy` via the downstream twitter-cli client. This preflight does not establish complete 24-hour coverage or thread reconstruction; those require implementation and full-run validation. Source methods await owner confirmation.
