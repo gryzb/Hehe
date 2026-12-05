@@ -22,7 +22,8 @@
       "sort": "top",
       "httpStatus": 200,
       "topLevelComments": 5
-    }
+    },
+    "lastVerifiedRunPostCount": 74
   },
   "x": {
     "tool": "twitter-cli",
@@ -40,5 +41,5 @@
     "enabled": false,
     "reason": "Platform search denied with LatestTabSrpDenySuspendedUsers; secondary-account review required; no further account requests"
   },
-  "sourceGate": "methods approved; X disabled under task fallback rule"
+  "sourceGate": "deployed and manually verified; Reddit enabled, X disabled pending owner account review"
 }

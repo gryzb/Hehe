@@ -107,3 +107,5 @@ systemctl disable --now cto-neuro-signals.timer
 Disabling the timer does not cancel an already running collection. Docker container logs rotate with `json-file`, `max-size=10m`, `max-file=3`; scheduled containers are removed after completion. The concise stdout summary is also captured by the existing system journal. Global logging settings are untouched.
 
 To update tools: deliberately change pins/hashes, rebuild, rerun tests and source checks, audit, then install the reviewed image ID/runtime configuration as root. The scheduled service does not auto-update tools or execute source text.
+
+Deployment verification snapshot: [`config/deployment-check.json`](config/deployment-check.json). The current daily counts/errors are always in `signals/latest.json`.

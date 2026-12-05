@@ -1,0 +1,92 @@
+{
+  "verifiedAt": "2026-12-05T19:23:11.015636+00:00",
+  "publicUrl": "https://raw.githubusercontent.com/gryzb/Hehe/main/signals/latest.json",
+  "publicReadWithoutAuth": true,
+  "generatedAt": "2026-12-05T19:13:33Z",
+  "schemaValidated": true,
+  "unitResult": "success",
+  "automatedTestsPassed": 18,
+  "secretMatchesInCheckedRepoHistoryAndLogs": 0,
+  "runtimeImage": "sha256:e8b6bb2fe3347404b70c9a7efb3f1770dfc6ac72c124ab045e3ead7d047d23a6",
+  "nextRunUTC": "2026-12-06T00:30:00Z",
+  "nextRunAsiaHoChiMinh": "2026-12-06T07:30:00+07:00",
+  "reddit": {
+    "LocalLLaMA": 15,
+    "ClaudeCode": 15,
+    "ClaudeAI": 15,
+    "ChatGPTCoding": 5,
+    "cursor": 3,
+    "mcp": 15,
+    "ExperiencedDevs": 1,
+    "MachineLearning": 5
+  },
+  "xEnabled": false,
+  "x": {
+    "karpathy": 0,
+    "simonw": 0,
+    "swyx": 0,
+    "HamelHusain": 0,
+    "OfirPress": 0,
+    "theo": 0,
+    "teortaxesTex": 0,
+    "hugobowne": 0,
+    "omarsar0": 0,
+    "jerryjliu0": 0,
+    "ClementDelangue": 0
+  },
+  "errors": [
+    {
+      "source": "reddit:cursor:comments:1ydeyjt",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "reddit:cursor:comments:1yd0tni",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "x:karpathy",
+      "message": "X disabled: platform denied account search access; owner review required"
+    },
+    {
+      "source": "x:simonw",
+      "message": "X disabled: platform denied account search access; owner review required"
+    },
+    {
+      "source": "x:swyx",
+      "message": "X disabled: platform denied account search access; owner review required"
+    },
+    {
+      "source": "x:HamelHusain",
+      "message": "X disabled: platform denied account search access; owner review required"
+    },
+    {
+      "source": "x:OfirPress",
+      "message": "X disabled: platform denied account search access; owner review required"
+    },
+    {
+      "source": "x:theo",
+      "message": "X disabled: platform denied account search access; owner review required"
+    },
+    {
+      "source": "x:teortaxesTex",
+      "message": "X disabled: platform denied account search access; owner review required"
+    },
+    {
+      "source": "x:hugobowne",
+      "message": "X disabled: platform denied account search access; owner review required"
+    },
+    {
+      "source": "x:omarsar0",
+      "message": "X disabled: platform denied account search access; owner review required"
+    },
+    {
+      "source": "x:jerryjliu0",
+      "message": "X disabled: platform denied account search access; owner review required"
+    },
+    {
+      "source": "x:ClementDelangue",
+      "message": "X disabled: platform denied account search access; owner review required"
+    }
+  ],
+  "scope": "One-time deployment verification snapshot; latest daily state is in signals/latest.json"
+}
